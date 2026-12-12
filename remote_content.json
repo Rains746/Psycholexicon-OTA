@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.12.17.32",
+  "version": "2026.12.12.17.59",
   "announcement": "",
   "announcements": [
     {
@@ -7,7 +7,7 @@
       "tag": "New",
       "date": "2026-12-12",
       "title": "6-Stage Curriculum & Syllabus Architecture Live",
-      "body": "All 20 psychology categories now include 6 progressive stages (602 units, 10,038 parts) with Unit Syllabus Architecture and per-part Lesson Blueprints. Happy learning ☺️"
+      "body": "All 20 psychology categories now include 6 progressive stages (602 units, 10,038 parts) with Unit Syllabus Architecture and per-part Lesson Blueprints."
     },
     {
       "id": "ann_mcq_sync",
@@ -1422,5 +1422,5 @@
     }
   ],
   "terms": [],
-  "updatedAt": "2026-12-12T17:32:06.129Z"
+  "updatedAt": "2026-12-12T17:59:10.864Z"
 }
