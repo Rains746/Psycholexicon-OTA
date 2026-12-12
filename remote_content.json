@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.12.01",
+  "version": "2026.12.12.17.32",
   "announcement": "",
   "announcements": [
     {
@@ -7,7 +7,7 @@
       "tag": "New",
       "date": "2026-12-12",
       "title": "6-Stage Curriculum & Syllabus Architecture Live",
-      "body": "All 20 psychology categories now include 6 progressive stages (602 units, 10,038 parts) with Unit Syllabus Architecture and per-part Lesson Blueprints."
+      "body": "All 20 psychology categories now include 6 progressive stages (602 units, 10,038 parts) with Unit Syllabus Architecture and per-part Lesson Blueprints. Happy learning ☺️"
     },
     {
       "id": "ann_mcq_sync",
@@ -17,11 +17,7 @@
       "body": "Complete any part to unlock its 10-question diagnostic MCQ and sync mastered topics directly into the Game Engine."
     }
   ],
-  "pricing": {
-    "INT": 79,
-    "ADV": 119,
-    "BUNDLE": 199
-  },
+  "pricing": {},
   "articles": {},
   "premiumMcqs": [
     {
@@ -1426,5 +1422,5 @@
     }
   ],
   "terms": [],
-  "updatedAt": "2026-12-12T22:10:00+05:30"
+  "updatedAt": "2026-12-12T17:32:06.129Z"
 }
