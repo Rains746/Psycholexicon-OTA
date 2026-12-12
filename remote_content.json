@@ -1,14 +1,67 @@
 {
-  "version": "2026.12.12.13.20",
+  "version": "2026.12.12.13.22",
   "announcement": "",
   "pricing": {},
   "articles": {
+    "cat_01_u01_p04": {
+      "title": "Core Goals of Psychology: Description, Explanation, Prediction, and Control",
+      "unitTitle": "Nature, Scope, and Evolution of Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T13:22:03.538Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>The four core goals of psychology—description, explanation, prediction, and control (or positive influence)—define the scientific progression from systematically documenting what happens, to understanding why it happens, forecasting when it will occur, and ethically modifying behavior or outcomes.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Define the four foundational goals of scientific psychology: description, explanation, prediction, and control.</li><li>Trace how the four goals form a progressive hierarchy from observation to intervention.</li><li>Distinguish between describing a behavior and explaining its underlying causal mechanisms.</li><li>Explain how correlational research supports prediction while experimental research supports causal explanation and control.</li><li>Apply the four goals to a real-world clinical, educational, or social problem while noting ethical boundaries of behavioral control.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Description:</strong> Systematically observing, classifying, and measuring what a behavior or mental process looks like, how often it occurs, and under what conditions (answering &#39;What is happening?&#39;).</p><p><strong>Explanation:</strong> Identifying the underlying biological, cognitive, learning, or social mechanisms and causal laws that produce a phenomenon (answering &#39;Why is it happening?&#39;).</p><p><strong>Prediction:</strong> Using established patterns, correlations, and theoretical models to forecast future behavior or risk from known predictors (answering &#39;When and for whom will it happen?&#39;).</p><p><strong>Control:</strong> Applying psychological principles and experimental interventions to modify, prevent, or improve behavior and mental health outcomes (answering &#39;How can it be changed?&#39;).</p><p><strong>Prediction Vs Causation:</strong> Strong statistical predictors (e.g., socioeconomic risk markers) allow accurate prediction even before full causal mechanisms are isolated.</p><p><strong>Ethical Control:</strong> In modern psychology, &#39;control&#39; means empowering adaptive change (e.g., reducing anxiety, improving learning) with informed consent—never coercive manipulation.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Sequential progression: accurate description precedes valid explanation, which strengthens prediction and intervention.</li><li>Method-goal alignment: observation/surveys describe; correlations predict; experiments explain and test control.</li><li>Theory-driven explanation: moves beyond labels to testable causal mechanisms.</li><li>Probabilistic prediction: forecasts likelihoods and risk ratios across groups rather than infallible individual certainty.</li><li>Evidence-based application: clinical, educational, and organizational interventions operationalize the control goal.</li><li>Ethically bounded: human autonomy, beneficence, and non-maleficence govern all behavioral modification.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Description And Prediction:</strong> Focus on identifying observable patterns, prevalence, and statistical associations without necessarily establishing causal mechanisms.</p><p><strong>Explanation And Control:</strong> Require isolating causal variables, ruling out confounds, and demonstrating that manipulating a mechanism reliably alters the outcome.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Description:</strong> Cataloging symptoms, frequencies, or scores (e.g., documenting that 20% of first-year students report severe test anxiety).</p><p><strong>Explanation:</strong> Testing why test anxiety impairs recall (e.g., intrusive worry consumes working-memory capacity under evaluative threat).</p><p><strong>Control:</strong> Implementing an intervention (e.g., cognitive reappraisal + retrieval practice) that lowers anxiety and raises exam performance.</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How do the four goals apply to adolescent smartphone overuse and sleep disruption?</p><ol><li>Description: measure nightly screen time, sleep onset latency, and daytime fatigue across adolescents.</li><li>Explanation: test causal mechanisms—blue-light melatonin suppression, cognitive arousal from notifications, and bedtime procrastination.</li><li>Prediction: model which screen-use patterns and evening habits best predict next-day attentional deficits.</li><li>Control: test a behavioral intervention (e.g., 60-minute pre-sleep device curfew + wind-down routine) in a randomized trial to improve sleep duration.</li></ol><p><strong>Critical Caution:</strong> Jumping straight to &#39;control&#39; (interventions) without accurate description or valid explanation often produces ineffective or harmful programs.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Clinical psychology: diagnosing symptoms (description), case formulation (explanation), relapse risk assessment (prediction), and CBT (control).</li><li>Educational psychology: identifying learning gaps, explaining cognitive bottlenecks, predicting dropout risk, and designing tutoring.</li><li>Industrial-organizational psychology: job analysis, predicting employee performance, and reducing workplace burnout.</li><li>Public health: tracking vaccine hesitancy, modeling behavior change, and designing nudge interventions.</li><li>Forensic psychology: risk assessment for recidivism and evidence-based rehabilitation.</li><li>Traffic and human-factors engineering: studying driver distraction to redesign safer cockpit and dashboard interfaces.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Confusing a diagnostic label (description) with a causal explanation (e.g., &#39;he can&#39;t focus because he has ADHD&#39; is circular unless mechanisms are specified).</li><li>Assuming accurate prediction proves causation (e.g., ice cream sales predict drowning via summer temperature).</li><li>Interpreting the &#39;control&#39; goal as authoritarian mind control rather than therapeutic or adaptive behavior change.</li><li>Attempting interventions before gathering reliable descriptive baseline data.</li><li>Expecting psychological prediction to be 100% deterministic for every single individual.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Choose a behavior you want to improve (e.g., procrastination or irregular sleep) and write one concrete sentence for each of the four goals: Description, Explanation, Prediction, and Control.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Psychology&#39;s four goals—description, explanation, prediction, and control—link basic observation to practical human benefit. Description maps the phenomenon, explanation uncovers why it happens, prediction forecasts when it will occur, and ethical control applies that knowledge to improve lives.</p>"
+        }
+      ]
+    },
     "cat_01_u01_p03": {
       "title": "Psychology as natural social science",
       "unitTitle": "",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:20:06.601Z",
+      "savedAt": "2026-12-12T13:22:03.546Z",
       "sections": [
         {
           "title": "Psychology as natural social science",
@@ -21,7 +74,7 @@
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:20:06.602Z",
+      "savedAt": "2026-12-12T13:22:03.547Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -74,7 +127,7 @@
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:20:06.602Z",
+      "savedAt": "2026-12-12T13:22:03.547Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -124,5 +177,5 @@
     }
   },
   "terms": [],
-  "updatedAt": "2026-12-12T13:20:06.602Z"
+  "updatedAt": "2026-12-12T13:22:03.547Z"
 }
