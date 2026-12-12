@@ -1,0 +1,62 @@
+{
+  "version": "2026.12.12.12.55",
+  "announcement": "",
+  "pricing": {},
+  "articles": {
+    "cat_01_u01_p01": {
+      "title": "Meaning and Formal Definition of Psychology",
+      "unitTitle": "Nature, Scope, and Evolution of Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T12:55:34.237Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>Psychology is the scientific study of behavior and mental processes—encompassing observable actions, physiological responses, cognitive operations, emotions, and subjective experiences—investigated through systematic empirical methods.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Trace the etymological roots of the term &#39;psychology&#39; from Greek philosophy to modern empirical science.</li><li>State the formal contemporary definition of psychology as the scientific study of behavior and mental processes.</li><li>Distinguish between overt behavior and covert mental processes with concrete psychological examples.</li><li>Explain why empirical methodology—not subject matter alone—defines psychology as a scientific discipline.</li><li>Contrast scientific psychology with folk psychology, pop psychology, and pseudoscientific claims.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Psyche And Logos:</strong> Derived from the Greek words &#39;psyche&#39; (soul, mind, or breath of life) and &#39;logos&#39; (rational study or discourse), originally signifying the study of the soul.</p><p><strong>Scientific Study:</strong> Relies on systematic observation, operationalization, controlled testing, and statistical evaluation rather than intuition, authority, or anecdote.</p><p><strong>Overt Behavior:</strong> Any directly observable and measurable action or physiological response of an organism (e.g., speaking, reaction time, avoidance, heart rate).</p><p><strong>Mental Processes:</strong> Internal, covert psychological events—such as perception, attention, memory, reasoning, beliefs, and emotions—inferred from behavioral, self-report, and neurobiological indices.</p><p><strong>Operational Definition:</strong> Specifying an abstract psychological construct (e.g., anxiety or intelligence) in terms of the exact measurable procedures used to observe or quantify it.</p><p><strong>Biopsychosocial Scope:</strong> Recognizing that behavior and mind emerge from interacting biological, psychological, and sociocultural determinants.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Empirical: tests claims against observable behavioral, self-report, or physiological evidence.</li><li>Dual-focus: examines both externally observable behavior and internal cognitive-affective processes.</li><li>Multi-level: spans neural circuits, individual cognition, interpersonal dynamics, and cultural contexts.</li><li>Deterministic yet probabilistic: identifies lawful patterns and risk/protective factors rather than rigid absolutes.</li><li>Self-correcting: updates theories when replication or new evidence contradicts prior assumptions.</li><li>Both basic and applied: generates foundational knowledge while solving real-world clinical, educational, and organizational problems.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Folk Or Pop Psychology:</strong> Relies on common-sense proverbs, personal anecdotes, confirmation bias, and untestable generalizations (e.g., &#39;opposites attract&#39; or rigid left-brain/right-brain myths).</p><p><strong>Scientific Psychology:</strong> Formulates falsifiable hypotheses, uses standardized measurement and control groups, quantifies uncertainty, and specifies boundary conditions for every claim.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Behavior:</strong> Outwardly observable and recordable actions, motor responses, and physiological outputs.</p><p><strong>Mental Processes:</strong> Internal, private cognitive and affective states (thoughts, imagery, feelings) inferred indirectly through behavior and brain activity.</p><p><strong>Experience:</strong> The first-person, subjective phenomenological awareness of perceiving, feeling, or acting in a given context.</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> Why does a student freeze and forget well-studied material during an oral examination?</p><ol><li>Identify overt behavior: speech hesitation, avoidance of eye contact, and elevated heart rate.</li><li>Identify covert mental processes: intrusive worry thoughts, narrowed working-memory capacity, and threat appraisal.</li><li>Identify biological correlates: sympathetic nervous system activation and cortisol release.</li><li>Operationalize test anxiety using a validated scale and measure recall performance under timed vs. untimed conditions.</li><li>Test whether cognitive reappraisal or retrieval practice reduces the freezing response.</li></ol><p><strong>Critical Caution:</strong> Simply labeling the student &#39;nervous&#39; or &#39;unprepared&#39; is folk description, not psychological explanation; scientific psychology isolates measurable cognitive interference and autonomic arousal mechanisms.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Clinical diagnosis and evidence-based psychotherapy for mental health conditions.</li><li>Educational assessment, learning design, and intervention for learning difficulties.</li><li>Organizational selection, leadership development, and workplace well-being.</li><li>Health promotion, stress management, and behavioral adherence in medical care.</li><li>Forensic evaluation of memory reliability, competency, and decision-making.</li><li>Human-computer interaction and ergonomic design grounded in cognitive limits.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Equating psychology solely with clinical counseling or &#39;reading people&#39;s minds.&#39;</li><li>Assuming psychology is merely common sense because everyone has everyday experience with human behavior.</li><li>Ignoring covert mental processes (extreme behaviorism) or ignoring measurable behavior (pure armchair speculation).</li><li>Treating self-help claims, astrology, or graphology as branches of scientific psychology.</li><li>Confusing a psychological construct (e.g., &#39;motivation&#39;) with its single operational measure.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Choose an everyday human experience (such as procrastination or stage fright) and write: (1) two observable overt behaviors, (2) two covert mental processes involved, and (3) one measurable way a psychologist could operationalize the phenomenon.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Psychology evolved from philosophical inquiry into the soul to an empirical science of behavior and mental processes. Its defining feature is not merely what it studies, but how it studies it—through systematic, falsifiable, and evidence-based inquiry.</p>"
+        }
+      ]
+    }
+  },
+  "terms": [],
+  "updatedAt": "2026-12-12T12:55:34.238Z"
+}
