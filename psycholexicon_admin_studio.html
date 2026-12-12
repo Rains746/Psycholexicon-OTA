@@ -627,12 +627,14 @@
           <div class="card">
             <div class="title">API &amp; GitHub Direct Push Settings</div>
             <div class="sub">Credentials stay strictly in this browser/device's localStorage and are never exported into public JSON bundles.</div>
+            <div><label class="lbl">OTA GitHub Repository (owner/repo)</label><input id="cfg-ota-repo" type="text" class="inp" placeholder="Rains746/Psycholexicon-OTA" value="${esc(cfg.otaRepo || 'Rains746/Psycholexicon-OTA')}" /></div>
             <div><label class="lbl">Groq API Key (for Article Generation)</label><input id="cfg-groq" type="password" class="inp" placeholder="gsk_..." value="${esc(cfg.groqKey || '')}" /></div>
             <div><label class="lbl">GitHub Personal Access Token (optional, for direct repo push)</label><input id="cfg-gh" type="password" class="inp" placeholder="ghp_..." value="${esc(cfg.ghToken || '')}" /></div>
             <div class="row">
               <button class="btn primary" onclick="saveConfig()">Save Credentials</button>
               <button class="btn ok" onclick="pushToGitHub()">Push Content &amp; Keys to GitHub</button>
             </div>
+            <div class="meta" style="margin-top:0.45rem">Status: Groq Key ${cfg.groqKey ? 'Saved ✓' : 'Not set'} &bull; GitHub Token ${cfg.ghToken ? 'Saved ✓' : 'Not set'} &bull; Repo: ${esc(cfg.otaRepo || 'Rains746/Psycholexicon-OTA')}</div>
           </div>
 
           <div class="card">
@@ -806,11 +808,16 @@
     }
 
     function saveConfig() {
-      const otaRepo = document.getElementById('cfg-ota-repo').value.trim() || 'Rains746/Psycholexicon-OTA';
-      const groqKey = document.getElementById('cfg-groq').value.trim();
-      const ghToken = document.getElementById('cfg-gh').value.trim();
-      write(SK.CONFIG, { otaRepo, groqKey, ghToken });
+      const otaEl = document.getElementById('cfg-ota-repo');
+      const groqEl = document.getElementById('cfg-groq');
+      const ghEl = document.getElementById('cfg-gh');
+      const otaRepo = (otaEl && otaEl.value ? otaEl.value.trim() : '') || 'Rains746/Psycholexicon-OTA';
+      const groqKey = groqEl && groqEl.value ? groqEl.value.trim() : '';
+      const ghToken = ghEl && ghEl.value ? ghEl.value.trim() : '';
+      const prevCfg = read(SK.CONFIG, {});
+      write(SK.CONFIG, { ...prevCfg, otaRepo, groqKey, ghToken });
       toast('Credentials saved locally');
+      render();
     }
 
     function buildRemoteContentPayload() {
