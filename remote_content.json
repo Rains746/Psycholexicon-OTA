@@ -1,14 +1,80 @@
 {
-  "version": "2026.12.12.12.55",
+  "version": "2026.12.12.13.16",
   "announcement": "",
   "pricing": {},
   "articles": {
+    "cat_01_u01_p03": {
+      "title": "Psychology as natural social science",
+      "unitTitle": "",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T13:16:33.001Z",
+      "sections": [
+        {
+          "title": "Psychology as natural social science",
+          "html": "<p>{\n  \"unit\": 1,\n  \"unit_title\": \"Nature, Scope, and Evolution of Psychology\",\n  \"part\": 3,\n  \"part_title\": \"Psychology as a Natural and Social Science\",\n  \"learning_objectives\": [\n    \"Explain why psychology occupies a bridge position between the natural sciences and the social sciences.\",\n    \"Identify the natural-science foundations of psychology in biology, neuroscience, genetics, and physics.\",\n    \"Identify the social-science foundations of psychology in culture, social structure, norms, and interpersonal context.\",\n    \"Analyze how biological and sociocultural determinants interact in shaping human behavior.\",\n    \"Evaluate why purely reductionist or purely sociological explanations are incomplete.\"\n  ],\n  \"definition\": \"Psychology is a hybrid hub science that integrates natural-science investigation of biological, neural, and evolutionary mechanisms with social-science analysis of culture, interpersonal relationships, institutions, and meaning systems.\",\n  \"key_concepts\": {\n    \"natural_science_dimension\": \"Studies brain circuitry, neurotransmitters, hormones, genetics, sensory transduction, and evolutionary adaptations using controlled laboratory and physiological methods.\",\n    \"social_science_dimension\": \"Investigates how language, family systems, socioeconomic status, cultural norms, prejudice, and social roles shape thought and behavior.\",\n    \"hub_science\": \"Psychology connects directly to neuroscience, medicine, and biology on one side, and sociology, anthropology, economics, and education on the other.\",\n    \"biological_reductionism\": \"The error of assuming all psychological phenomena can be fully explained solely at the molecular or neural level without reference to context or meaning.\",\n    \"cultural_relativism_vs_universals\": \"Balancing universal human neurocognitive capacities with culturally specific expressions and values.\",\n    \"biopsychosocial_interaction\": \"Biological predispositions, individual learning/cognition, and social environments continuously co-regulate each other.\"\n  },\n  \"core_attributes\": [\n    \"Methodological rigor: applies experimental control, psychometrics, and statistical inference across both biological and social questions.\",\n    \"Dual grounding: anchors mental processes in physical brain activity while situating individuals inside social worlds.\",\n    \"Cross-level causality: recognizes both bottom-up (neural to behavioral) and top-down (social stress to immune/neural change) pathways.\",\n    \"Contextual sensitivity: accounts for cultural, historical, and ecological variation in human norms.\",\n    \"Interdisciplinary reach: informs psychiatry, public health, behavioral economics, law, and education.\",\n    \"Anti-reductionist balance: treats neural, cognitive, and social levels as complementary rather than competing.\"\n  ],\n  \"comparative_contrast\": {\n    \"psychology_as_natural_science\": \"Focuses on universal biological hardware, sensory psychophysics, neurochemistry, and controlled laboratory experiments modeled after physics and biology.\",\n    \"psychology_as_social_science\": \"Focuses on socially constructed roles, cultural norms, language, group dynamics, and naturalistic or quasi-experimental field studies.\"\n  },\n  \"conceptual_distinctions\": {\n    \"biological_level\": \"Genes, neurotransmitters, brain regions, and autonomic arousal underlying a psychological state.\",\n    \"psychological_level\": \"Individual perception, memory, appraisal, personality traits, and learned habits.\",\n    \"social_cultural_level\": \"Family dynamics, peer norms, cultural values, and socioeconomic structures shaping how behavior is expressed.\"\n  },\n  \"psychology_example\": {\n    \"question\": \"How do natural and social factors jointly explain major depressive disorder?\",\n    \"outline\": [\n      \"Natural-science level: examine genetic vulnerability, HPA-axis cortisol dysregulation, and altered prefrontal-limbic connectivity.\",\n      \"Psychological level: assess negative cognitive schemas, rumination, and learned helplessness.\",\n      \"Social-science level: analyze chronic poverty, bereavement, social isolation, stigma, and cultural idioms of distress.\",\n      \"Integrative synthesis: chronic social adversity triggers biological stress pathways in vulnerable individuals, reinforcing depressive cognition.\"\n    ],\n    \"critical_caution\": \"Finding a neural correlate (e.g., altered amygdala activity) does not prove a disorder is 'purely biological' or independent of social adversity.\"\n  },\n  \"applications\": [\n    \"Designing clinical treatments that combine pharmacotherapy with psychotherapy and family/social support.\",\n    \"Adapting psychometric tests and counseling models across diverse cultural and linguistic groups.\",\n    \"Informing public health campaigns by pairing behavioral science with community norms.\",\n    \"Studying how social inequality and chronic stress affect physical and neurocognitive health.\",\n    \"Advancing behavioral economics and organizational policy using realistic models of human decision-making.\",\n    \"Preventing WEIRD-sample overgeneralization by testing cross-cultural validity.\"\n  ],\n  \"common_errors\": [\n    \"Classifying psychology exclusively as an arts/social subject or exclusively as a biological science.\",\n    \"Assuming neurobiological explanations are automatically more 'scientific' than cognitive or social explanations.\",\n    \"Ignoring cultural norms when interpreting emotional expression, intelligence scores, or personality traits.\",\n    \"Treating nature (biology) and nurture (social environment) as additive rather than dynamically interacting.\",\n    \"Overlooking how social experiences physically remodel the brain via neuroplasticity.\"\n  ],\n  \"application_exercise\": \"Select 'aggression' or 'eating behavior' and list one natural-science variable, one individual psychological variable, and one social-science variable that jointly influence it.\",\n  \"recap\": \"Psychology bridges the natural and social sciences because humans are simultaneously biological organisms and social beings. Neither brain chemistry alone nor cultural context alone can capture the full complexity of behavior and mental life.\",\n  \"next_lesson\": {\n    \"unit\": 1,\n    \"part\": 4,\n    \"topic\": \"Core goals of psychology: description, explanation, prediction, and control\"\n  }\n}</p>"
+        }
+      ]
+    },
+    "cat_11_u01_p02": {
+      "title": "From Soul and Mind to Consciousness and Behavior",
+      "unitTitle": "Nature, Scope, and Evolution of Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T13:16:33.001Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>The historical evolution of psychology reflects a progressive shift from metaphysical speculation about the soul and philosophical theories of mind toward systematic study of conscious experience, observable behavior, and empirically inferred cognitive processes.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Trace the historical shift in psychology&#39;s subject matter from soul to mind, consciousness, and observable behavior.</li><li>Explain why the concept of &#39;soul&#39; proved untestable within empirical science.</li><li>Analyze how Wundt and Titchener operationalized conscious experience and why introspection faced methodological limits.</li><li>Describe John B. Watson&#39;s behaviorist critique and how it reshaped 20th-century psychology.</li><li>Explain how the cognitive revolution integrated internal mental processes with objective behavioral measurement.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Study Of Soul:</strong> Ancient Greek philosophers (Plato, Aristotle) treated &#39;psyche&#39; as the animating principle of life, but metaphysical definitions lacked empirical measurability.</p><p><strong>Study Of Mind:</strong> Early modern rationalists and empiricists (Descartes, Locke) reframed psychology around mental faculties, ideas, and mind-body interaction.</p><p><strong>Study Of Consciousness:</strong> Wilhelm Wundt (1879) and Edward Titchener defined psychology as the scientific analysis of immediate conscious experience using trained introspection.</p><p><strong>Study Of Behavior:</strong> John B. Watson (1913) rejected introspection as subjective and redefined psychology as a purely objective science of stimulus-response behavior.</p><p><strong>Cognitive Reintegration:</strong> Mid-20th-century cognitive psychologists demonstrated that internal mental representations can be studied rigorously through reaction times, errors, and neural correlates.</p><p><strong>Contemporary Synthesis:</strong> Modern psychology defines its domain as both observable behavior and covert mental processes.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Methodological progression: each era shifted its subject matter to match what could be investigated reliably.</li><li>Decline of metaphysics: untestable constructs gave way to operationalized variables.</li><li>Rise and limits of introspection: revealed subjective variability across laboratories.</li><li>Behaviorist rigor: established controlled experimental standards and operationalism.</li><li>Cognitive comeback: restored attention, memory, and language using objective behavioral indices.</li><li>Cumulative integration: modern psychology retains behavioral precision alongside cognitive and neural depth.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Introspectionism:</strong> Relied on trained observers verbally reporting internal sensations and feelings; suffered from lack of independent verification and observer bias.</p><p><strong>Radical Behaviorism:</strong> Focused strictly on publicly observable stimuli, responses, and reinforcement histories; achieved high experimental rigor but neglected internal cognitive mediation.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Soul:</strong> A philosophical or theological construct denoting an immaterial essence; outside empirical falsification.</p><p><strong>Consciousness:</strong> Immediate subjective awareness of sensations, thoughts, and feelings at a given moment.</p><p><strong>Behavior:</strong> Publicly observable motor, verbal, and physiological actions measurable by independent observers.</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How would different historical eras study human fear of snakes?</p><ol><li>Era of Mind (Philosophical): speculate on innate rational vs. irrational passions.</li><li>Era of Consciousness (Structuralism): ask trained participants to introspect on sensations and feelings while viewing a snake.</li><li>Era of Behavior (Behaviorism): measure heart rate, avoidance distance, and conditioned fear acquisition without relying on verbal introspection.</li><li>Modern Integrative Era: combine physiological arousal, attentional bias (reaction time), and cognitive threat appraisal.</li></ol><p><strong>Critical Caution:</strong> Rejecting introspection as a sole method does not mean subjective experience is unreal; modern psychology measures subjective reports alongside objective behavioral and neural indicators.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Understanding why modern clinical assessment combines self-report, behavioral observation, and physiological metrics.</li><li>Avoiding untestable metaphysical claims in scientific research design.</li><li>Recognizing how measurement tools constrain which psychological theories can be tested.</li><li>Evaluating historical debates in NTA UGC NET and university psychology curricula.</li><li>Designing multi-method experiments that bridge covert cognition and overt action.</li><li>Appreciating why psychology requires both theoretical depth and operational precision.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Claiming Wundt rejected all objective methods—he also used reaction-time chronometry.</li><li>Assuming behaviorism denied that thoughts exist, rather than arguing they were unsuitable for scientific measurement at the time.</li><li>Treating the transition across eras as total replacement rather than methodological refinement.</li><li>Confusing &#39;mind&#39; in philosophy with operationalized cognitive constructs in modern psychology.</li><li>Overlooking how computer and information-processing metaphors enabled the cognitive revolution.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Take the phenomenon of &#39;pain&#39; and explain in 3–4 sentences how a structuralist, a behaviorist, and a modern cognitive-neuroscience researcher would each define and measure it differently.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Psychology&#39;s definition evolved from soul to mind, consciousness, behavior, and finally the integrated study of behavior and mental processes. Each shift was driven by the search for methods that are both empirically rigorous and true to human experience.</p>"
+        }
+      ]
+    },
     "cat_01_u01_p01": {
       "title": "Meaning and Formal Definition of Psychology",
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T12:55:34.237Z",
+      "savedAt": "2026-12-12T13:16:33.001Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -58,5 +124,5 @@
     }
   },
   "terms": [],
-  "updatedAt": "2026-12-12T12:55:34.238Z"
+  "updatedAt": "2026-12-12T13:16:33.001Z"
 }
