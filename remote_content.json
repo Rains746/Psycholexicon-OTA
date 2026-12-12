@@ -1,14 +1,597 @@
 {
-  "version": "2026.12.12.13.56",
+  "version": "2026.12.12.14.14",
   "announcement": "",
   "pricing": {},
   "articles": {
-    "cat_11_u01_p12": {
+    "cat_01_u02_p11": {
+      "title": "Comparing Major Psychological Perspectives on a Single Behavior",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.388Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>Multi-perspective comparative analysis is the integrative skill of examining one psychological phenomenon across major theoretical lenses—biological, behavioral, cognitive, psychodynamic, humanistic, evolutionary, and sociocultural—to see how different levels of explanation complement each other.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Analyze a single human behavior simultaneously through psychodynamic, behavioral, cognitive, humanistic, biological, evolutionary, and sociocultural lenses.</li><li>Identify the unique explanatory strengths and blind spots of each psychological perspective.</li><li>Demonstrate why competing perspectives often describe different levels of analysis rather than mutually exclusive truths.</li><li>Synthesize multi-perspective insights into a coherent, evidence-based formulation.</li><li>Avoid eclecticism without rigor by matching each perspective to empirical evidence.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Levels Of Analysis:</strong> Behavior can be explained at neural/genetic, cognitive/computational, learning-history, subjective-meaning, or cultural-system levels without contradiction.</p><p><strong>Explanatory Blind Spots:</strong> Every single perspective illuminates one slice of behavior while underemphasizing others (e.g., pure behaviorism misses subjective meaning; pure humanism misses neural constraints).</p><p><strong>Complementarity Principle:</strong> Different perspectives often answer different &#39;why&#39; questions (immediate mechanism vs. learning history vs. cultural norm vs. evolutionary function).</p><p><strong>Theoretical Integration:</strong> Combining compatible mechanisms (e.g., cognitive appraisal + behavioral reinforcement + neurobiology) rather than mixing contradictory assumptions carelessly.</p><p><strong>Empirical Arbitration:</strong> When two perspectives make competing predictions about the same level, controlled evidence determines which holds.</p><p><strong>Pragmatic Clinical Selection:</strong> Choosing the perspective(s) with the strongest empirical support for the specific problem at hand.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Intellectual flexibility: prevents dogmatic adherence to a single school.</li><li>Diagnostic clarity: distinguishes biological triggers from learned habits and cultural contexts.</li><li>Exam and scholarly readiness: prepares students to compare schools systematically.</li><li>Evidence-first synthesis: avoids &#39;anything-goes&#39; eclecticism by grounding each lens in data.</li><li>Client-tailored intervention: aligns treatment with the maintaining mechanisms of the case.</li><li>Bridge to research methods: prepares learners to ask how each perspective tests its claims empirically.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Single School Dogmatism:</strong> Forces every human problem into one favorite explanation (e.g., reducing all distress to neurotransmitters or all conflict to childhood repression).</p><p><strong>Integrative Perspectivism:</strong> Evaluates biological, learning, cognitive, existential, and social contributions systematically against empirical evidence.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Syncretism:</strong> Uncritically blending incompatible theories without checking whether their assumptions or evidence cohere.</p><p><strong>Theoretical Integration:</strong> Synthesizing distinct mechanisms into a unified, testable model (e.g., cognitive-behavioral or biopsychosocial models).</p><p><strong>Levels Of Explanation:</strong> Different scales of analysis (neural, cognitive, interpersonal, cultural) describing the same phenomenon.</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How do seven major perspectives explain severe social anxiety?</p><ol><li>Biological: hyper-reactive amygdala threat response and inherited temperament (behavioral inhibition).</li><li>Evolutionary: oversensitive social-exclusion alarm that once protected group belonging.</li><li>Psychodynamic: unconscious fear of rejection or harsh internalized criticism.</li><li>Behavioral: classical fear conditioning paired with negative reinforcement via social avoidance.</li><li>Cognitive: attentional bias toward threat cues and catastrophic beliefs (&#39;everyone thinks I&#39;m foolish&#39;).</li><li>Humanistic: conditional worth leading to deep fear of authentic self-exposure.</li><li>Sociocultural: intense cultural norms around face-saving, status evaluation, or digital social comparison.</li></ol><p><strong>Critical Caution:</strong> Listing seven perspectives is only the first step; rigorous psychology tests which maintaining mechanisms are most active and modifiable for a specific person.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Comprehensive clinical case conceptualization and treatment planning.</li><li>Answering high-level synthesis essays and competitive exam questions.</li><li>Evaluating media headlines that oversimplify complex behavior to one cause.</li><li>Collaborating across neuroscientists, therapists, educators, and sociologists.</li><li>Designing multi-method research studies spanning biology, cognition, and culture.</li><li>Building a mature, non-dogmatic scientific mindset.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Assuming all perspectives are equally valid for every specific question regardless of evidence.</li><li>Treating complementary levels of analysis (e.g., neural and cognitive) as mutually exclusive.</li><li>Confusing &#39;eclectic&#39; with &#39;rigorous integration.&#39;</li><li>Leaving out the sociocultural or biological level when analyzing real-world behavior.</li><li>Failing to identify which mechanism is *maintaining* a behavior right now.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Pick one concrete behavior—such as &#39;chronic procrastination&#39; or &#39;helping a stranger&#39;—and write one clear sentence explaining it from each of four perspectives: Biological, Behavioral, Cognitive, and Sociocultural.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>No single classical or modern school holds a monopoly on understanding human behavior. Mastering how each perspective frames questions, gathers evidence, and complements other levels of analysis equips you to think like an integrative psychological scientist.</p>"
+        }
+      ]
+    },
+    "cat_01_u02_p10": {
+      "title": "Biopsychosocial Integrative Model",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.389Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>The biopsychosocial model, introduced by George Engel in 1977, is an integrative scientific and clinical framework proposing that health, illness, and human behavior result from continuous, dynamic interactions among biological, psychological, and sociocultural systems.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Define George Engel&#39;s biopsychosocial model (1977) and explain why it challenged biomedical reductionism.</li><li>Identify the biological, psychological, and social determinants within an integrative formulation.</li><li>Explain bidirectional interactions among brain/body, cognition/emotion, and social environment.</li><li>Apply the biopsychosocial model to conceptualize a clinical or health condition.</li><li>Evaluate the strengths and practical challenges of implementing biopsychosocial care.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Biomedical Reductionism:</strong> The traditional medical view that reduces illness exclusively to cellular or biochemical pathology, ignoring mind and social context.</p><p><strong>Biological Domain:</strong> Genetics, neuroanatomy, neurochemistry, immune/endocrine function, sleep, nutrition, and physical illness.</p><p><strong>Psychological Domain:</strong> Cognitive appraisals, beliefs, coping styles, emotion regulation, learning history, personality, and trauma.</p><p><strong>Social Domain:</strong> Family dynamics, social support, socioeconomic status, discrimination, workplace stress, and cultural norms.</p><p><strong>Systems Hierarchy:</strong> Engel&#39;s view that molecules, organs, individuals, families, and societies are nested, mutually influencing systems.</p><p><strong>4p Case Formulation:</strong> Clinical mapping of Predisposing, Precipitating, Perpetuating, and Protective factors across bio-psycho-social domains.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Anti-reductionist: rejects single-cause explanations (&#39;it&#39;s all chemical&#39; or &#39;it&#39;s all in your head&#39;).</li><li>Bidirectional causality: stress alters immune/brain function, and inflammation alters mood and cognition.</li><li>Clinical holism: treats the whole person in their relational and cultural context.</li><li>Multidisciplinary teamwork: naturally unites physicians, psychologists, social workers, and families.</li><li>Preventive power: targets upstream social and behavioral risk factors alongside biological symptoms.</li><li>Dominant modern standard: underpins contemporary clinical psychology, health psychology, and psychiatry.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Biomedical Model:</strong> Focuses narrowly on biological lesions or neurotransmitter deficits; treats subjective experience and social context as secondary.</p><p><strong>Biopsychosocial Model:</strong> Treats biological vulnerability, psychological appraisal/coping, and social environment as co-equal, interacting determinants.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Predisposing Factors:</strong> Long-standing biological, developmental, or social vulnerabilities (e.g., family history, early trauma).</p><p><strong>Precipitating Factors:</strong> Acute triggers that initiate an episode (e.g., job loss, bereavement, medical illness).</p><p><strong>Perpetuating Factors:</strong> Ongoing habits, beliefs, or environments that keep the problem going (e.g., avoidance, social isolation, insomnia).</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How does the biopsychosocial model explain chronic lower-back pain disability?</p><ol><li>Biological: tissue strain, central neural sensitization, and inflammatory signaling.</li><li>Psychological: pain catastrophizing (&#39;if I move, I will permanently damage my spine&#39;) and fear-avoidance leading to muscle deconditioning.</li><li>Social: workplace physical demands, financial worry, or family reinforcement of sick-role inactivity.</li><li>Integrated treatment: physical rehabilitation + CBT for catastrophizing + workplace ergonomic accommodation.</li></ol><p><strong>Critical Caution:</strong> The biopsychosocial model can become a vague &#39;laundry list&#39; unless clinicians specify *how* the biological, psychological, and social factors causally interact in a given case.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Clinical case formulation in psychology, psychiatry, and behavioral medicine.</li><li>Chronic pain, diabetes, and cardiovascular rehabilitation programs.</li><li>Addiction treatment combining medication-assisted therapy, CBT, and peer/family recovery support.</li><li>Public health interventions addressing both individual habits and structural determinants.</li><li>Diathesis-stress modeling of schizophrenia, depression, and anxiety disorders.</li><li>Medical education training physicians to communicate empathically and assess psychosocial context.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Treating the three domains as separate, non-interacting silos rather than a coupled feedback system.</li><li>Using the model to dismiss real biological pathology as &#39;psychosomatic&#39; or imagined.</li><li>Ignoring protective factors (strengths, social support, resilience) when building a case formulation.</li><li>Failing to prioritize which perpetuating factor is most modifiable first in treatment.</li><li>Forgetting George Engel (1977) as the originator of the biopsychosocial model.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Map &#39;insomnia&#39; across the three biopsychosocial domains by naming one biological factor, one psychological factor, and one social/environmental factor that maintain sleeplessness.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>George Engel&#39;s biopsychosocial model unifies biological, psychological, and social systems into a single integrative framework. It remains modern psychology&#39;s gold standard for understanding complex behavior, health, and clinical intervention.</p>"
+        }
+      ]
+    },
+    "cat_01_u02_p09": {
+      "title": "Positive Psychology Movement: Seligman and Flourishing",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.390Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>Positive psychology is the scientific study of the strengths, virtues, positive emotions, and optimal conditions that enable individuals and communities to thrive, complementing psychology&#39;s traditional focus on repairing pathology and distress.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Explain why Martin Seligman and Mihaly Csikszentmihalyi launched positive psychology in 1998.</li><li>Distinguish hedonic well-being (subjective well-being) from eudaimonic well-being (meaning and flourishing).</li><li>Describe Seligman&#39;s PERMA model of flourishing.</li><li>Explain core positive-psychology constructs: character strengths, flow, optimism, and resilience.</li><li>Critically evaluate positive psychology against &#39;toxic positivity&#39; and methodological critiques.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Beyond Disease Model:</strong> Shifting psychology from exclusively treating mental illness (-8 to 0) toward also understanding and cultivating well-being (0 to +8).</p><p><strong>Perma Model Seligman:</strong> Five measurable pillars of flourishing: Positive emotion, Engagement, Relationships, Meaning, and Accomplishment.</p><p><strong>Hedonic Vs Eudaimonic:</strong> Hedonic well-being emphasizes pleasure and life satisfaction (Diener&#39;s Subjective Well-Being); eudaimonic well-being emphasizes purpose, virtue, and self-realization (Ryff).</p><p><strong>Flow Csikszentmihalyi:</strong> A state of deep, effortless absorption when a task&#39;s challenge matches a person&#39;s high skill level.</p><p><strong>Character Strengths Via:</strong> Peterson and Seligman&#39;s classification of 24 measurable character strengths grouped under 6 universal virtues.</p><p><strong>Learned Optimism:</strong> Explanatory style treating setbacks as temporary, specific, and manageable rather than permanent, pervasive, and helpless.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Empirical methodology: unlike pop self-help, tests interventions via randomized controlled trials and psychometrics.</li><li>Balanced focus: complements—rather than replaces—clinical treatment of suffering.</li><li>Three levels of analysis: positive subjective experiences, positive individual traits, and positive institutions.</li><li>Broaden-and-build theory (Fredrickson): positive emotions expand attention and build lasting psychological and social resources.</li><li>Second-wave positive psychology: integrates painful emotions, tragedy, and post-traumatic growth rather than denying negativity.</li><li>Cross-domain reach: applied in schools, workplaces, healthcare, and military resilience.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Humanistic Psychology:</strong> Shared the focus on human growth and potential, but relied primarily on qualitative phenomenology and clinical philosophy.</p><p><strong>Positive Psychology:</strong> Commits explicitly to quantitative measurement, longitudinal surveys, and randomized experimental trials.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Positive Psychology:</strong> Evidence-based science studying when and why well-being, meaning, and strengths flourish—while acknowledging suffering.</p><p><strong>Toxic Positivity:</strong> Invalidating or suppressing genuine distress by demanding forced cheerfulness regardless of reality.</p><p><strong>Resilience:</strong> Adapting well and recovering baseline functioning in the face of adversity or trauma.</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How do positive-psychology researchers test whether gratitude interventions genuinely improve well-being?</p><ol><li>Randomly assign participants to a &#39;Three Good Things&#39; gratitude journal vs. a neutral daily-events control journal for 2 weeks.</li><li>Measure validated depressive symptoms and life satisfaction at baseline, post-test, and 1–6 month follow-ups.</li><li>Evaluate effect sizes and moderators (e.g., whether effort and genuine reflection drive gains rather than mechanical listing).</li></ol><p><strong>Critical Caution:</strong> Meta-analyses show positive psychology interventions produce modest, real improvements in well-being—they are helpful adjuncts, not miracle cures for severe clinical disorders or structural poverty.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Evidence-based well-being adjuncts in clinical therapy (Well-Being Therapy, positive CBT).</li><li>Positive education programs teaching resilience, growth mindset, and character strengths.</li><li>Workplace engagement and flow-optimized task design.</li><li>Healthcare coping and post-traumatic growth support for chronic illness.</li><li>Community and organizational policy tracking national well-being alongside GDP.</li><li>Personal habit design around meaningful relationships and mastery.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Equating positive psychology with &#39;just think happy thoughts&#39; or toxic positivity.</li><li>Ignoring Barbara Fredrickson&#39;s broaden-and-build theory and Ed Diener&#39;s subjective well-being research.</li><li>Assuming positive interventions can substitute for evidence-based clinical care in severe depression or psychosis.</li><li>Overlooking cultural differences in what constitutes &#39;happiness&#39; (e.g., high-arousal excitement vs. calm contentment).</li><li>Forgetting early statistical critiques (e.g., debunking the rigid 2.9013 positivity ratio).</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Using Seligman&#39;s PERMA framework, identify one concrete weekly activity for each of the five pillars (Positive emotion, Engagement, Relationships, Meaning, Accomplishment).</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Launched by Seligman and Csikszentmihalyi, positive psychology applies empirical science to study flourishing, flow, character strengths, and resilience—broadening psychology from healing illness alone to building meaningful, thriving lives.</p>"
+        }
+      ]
+    },
+    "cat_01_u02_p07": {
+      "title": "Biological and Evolutionary Perspectives",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.390Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>The biological perspective explains behavior and mental processes through nervous-system activity, neurochemistry, hormones, and genetics, whereas the evolutionary perspective explains universal human psychological mechanisms as adaptations shaped by natural and sexual selection.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Explain the core assumptions of the biological (neuroscientific) perspective in psychology.</li><li>Describe how evolutionary psychology applies natural and sexual selection to human behavior and cognition.</li><li>Distinguish between proximate (immediate biological) and ultimate (evolutionary) explanations.</li><li>Identify major methods used in biological and behavioral-genetic research.</li><li>Evaluate common misconceptions such as genetic determinism and evolutionary &#39;just-so&#39; stories.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Biological Neuroscience:</strong> Links thoughts, emotions, and actions to neural circuits, synaptic neurotransmitters, endocrine hormones, and brain plasticity.</p><p><strong>Behavioral Genetics:</strong> Uses twin, adoption, and genomic studies to estimate how genetic and environmental variations contribute to individual differences.</p><p><strong>Natural And Sexual Selection:</strong> Traits and cognitive mechanisms that enhanced ancestral survival or reproductive success became more frequent across generations.</p><p><strong>Proximate Vs Ultimate:</strong> Proximate explanations ask &#39;How does this mechanism work right now in the brain/body?&#39;; ultimate explanations ask &#39;Why did this capacity evolve?&#39;</p><p><strong>Epigenetics And Plasticity:</strong> Environmental experiences alter gene expression and remodel synaptic connections throughout life.</p><p><strong>Evolutionary Mismatch:</strong> Ancestral adaptations (e.g., craving calorie-dense sugar/fat or acute threat vigilance) can become maladaptive in modern environments.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Material grounding: treats every mental event as realized in physical brain activity.</li><li>Comparative continuity: studies conserved neural and behavioral systems across species.</li><li>Multi-method toolkit: employs fMRI, EEG, lesion studies, psychopharmacology, and twin registries.</li><li>Domain specificity debate: evolutionary psychologists debate modular adaptations vs. general-purpose intelligence.</li><li>Dynamic interaction: rejects rigid &#39;nature vs. nurture&#39; in favor of gene-environment interaction (G×E).</li><li>Falsifiability discipline: requires rigorous cross-cultural and experimental testing for evolutionary hypotheses.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Biological Perspective:</strong> Focuses on immediate physiological, neural, hormonal, and genetic mechanisms operating within an individual&#39;s lifetime.</p><p><strong>Evolutionary Perspective:</strong> Focuses on deep ancestral selection pressures that shaped species-typical psychological adaptations.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Heritability:</strong> A population statistic estimating the proportion of *variation* in a trait across individuals attributable to genetic differences—NOT the percentage of a trait in one person.</p><p><strong>Adaptation:</strong> An inherited mechanism shaped by natural selection for a specific survival or reproductive function.</p><p><strong>Spandrel Byproduct:</strong> A non-adaptive side effect of another evolved trait (Gould &amp; Lewontin).</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How do biological and evolutionary perspectives jointly explain human snake and spider fears?</p><ol><li>Biological (proximate): amygdala-driven fast threat circuit triggers immediate sympathetic fight-or-flight arousal.</li><li>Evolutionary (ultimate): ancestral humans who rapidly detected and avoided venomous reptiles had higher survival.</li><li>Prepared learning evidence: primates and infants learn fear associations to snakes far faster than to modern lethal hazards like electrical outlets.</li></ol><p><strong>Critical Caution:</strong> Biological or evolutionary explanations describe *what is* or *how it evolved*—they never justify harmful behavior morally (the naturalistic fallacy).</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Psychopharmacology and neuromodulation treatments for depression, schizophrenia, and bipolar disorder.</li><li>Neuropsychological rehabilitation following stroke or traumatic brain injury.</li><li>Understanding evolutionary mismatch in obesity, chronic stress, and digital overstimulation.</li><li>Identifying gene-environment risk pathways in developmental psychopathology.</li><li>Designing sleep and circadian schedules aligned with human neurobiology.</li><li>Informing behavioral neuroscience and neuropsychology careers.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Equating &#39;biological&#39; with &#39;unchangeable&#39;—neuroplasticity and therapy physically alter brain function.</li><li>Misinterpreting heritability (e.g., h² = 0.50 does NOT mean 50% of your personal intelligence is genetic and 50% environmental).</li><li>Assuming every current behavior is an evolutionary adaptation rather than a cultural invention or byproduct.</li><li>Committing the naturalistic fallacy (&#39;evolved = morally good&#39;).</li><li>Ignoring how social environments regulate hormone levels and gene expression.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Give one proximate (biological) explanation and one ultimate (evolutionary) explanation for why humans experience acute stress before public speaking.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Biological and evolutionary perspectives anchor psychology in physical brain mechanisms, genetics, and ancestral selection. Combined with environmental plasticity, they explain both how our minds operate moment-to-moment and why species-wide tendencies exist.</p>"
+        }
+      ]
+    },
+    "cat_01_u02_p08": {
+      "title": "Sociocultural and Cross-Cultural Perspectives",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.390Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>The sociocultural and cross-cultural perspectives examine how social interactions, cultural traditions, language, socioeconomic structures, and historical contexts shape human thought, emotion, identity, and psychopathology.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Explain how social contexts, norms, language, and culture shape perception, cognition, emotion, and selfhood.</li><li>Distinguish between cross-cultural psychology, cultural psychology, and indigenous psychology.</li><li>Describe Hofstede&#39;s and Triandis&#39;s frameworks of individualism vs. collectivism and independent vs. interdependent self-construal.</li><li>Analyze the WEIRD sampling problem and why it threatens universal claims in psychology.</li><li>Apply sociocultural awareness to clinical assessment, diagnosis, and research design.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Vygotsky Sociocultural Theory:</strong> Higher mental functions originate in social interaction and cultural tools (especially language) before becoming internalized.</p><p><strong>Individualism Vs Collectivism:</strong> Cultural orientation prioritizing personal autonomy and goals (individualism) versus group harmony, duty, and relational interdependence (collectivism).</p><p><strong>Self Construal Markus Kitayama:</strong> Independent self (defined by unique internal traits) vs. interdependent self (defined through social roles and relationships).</p><p><strong>Weird Bias:</strong> Henrich, Heine, and Norenzayan&#39;s finding that most psychology studies sample Western, Educated, Industrialized, Rich, and Democratic populations—an unrepresentative slice of humanity.</p><p><strong>Etic Vs Emic:</strong> Etic approaches seek universal psychological laws across cultures; emic approaches study concepts and meanings from inside a specific culture.</p><p><strong>Cultural Idioms Of Distress:</strong> Culturally specific ways people experience and communicate psychological suffering (e.g., somatic vs. emotional expressions).</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Context-centered: rejects studying the mind as a culture-free machine in a vacuum.</li><li>Universal vs. variable testing: tests which psychological findings hold globally and which vary by culture.</li><li>Anti-ethnocentrism: challenges treating Western norms as the default human baseline.</li><li>Developmental scaffolding: highlights how parents, peers, and institutions transmit cognitive tools.</li><li>Clinical necessity: prevents misdiagnosis of culturally normative beliefs or expressions.</li><li>Methodological rigor: requires measurement invariance and linguistic back-translation in cross-cultural research.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Cross Cultural Psychology:</strong> Compares psychological variables across two or more cultures to test universality and group differences (primarily etic).</p><p><strong>Cultural Psychology:</strong> Studies how mind and culture mutually constitute each other within specific cultural meanings and practices (primarily emic).</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Etic:</strong> Universal, culture-general constructs and standardized comparisons.</p><p><strong>Emic:</strong> Culture-specific meanings, categories, and indigenous concepts.</p><p><strong>Acculturation:</strong> Psychological and behavioral changes occurring when individuals or groups encounter a new culture (Berry&#39;s assimilation, integration, separation, marginalization).</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How does culture influence visual attention and causal attribution?</p><ol><li>Nisbett &amp; Masuda&#39;s studies compared East Asian and North American participants viewing underwater scenes.</li><li>American participants focused primarily on focal foreground fish (analytic attention) and dispositional causes.</li><li>Japanese participants attended more broadly to background context and relationships (holistic attention).</li><li>Demonstrates that even basic visual attention and attribution reflect cultural socialization.</li></ol><p><strong>Critical Caution:</strong> Avoid stereotyping individuals from their nation&#39;s average cultural score; massive within-culture variation always exists.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Cultural Formulation Interview (DSM-5-TR) to improve psychiatric diagnosis across diverse communities.</li><li>Adapting psychometric tests with cultural norms and measurement invariance checks.</li><li>Designing culturally responsive psychotherapy (e.g., incorporating family systems in collectivist contexts).</li><li>Reducing cross-cultural misunderstandings in global workplaces and education.</li><li>Correcting WEIRD sampling bias in university and replication research.</li><li>Developing indigenous psychologies (e.g., Indian psychology constructs like Triguna and Anasakti).</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Equating culture solely with race or nationality rather than shared norms, practices, and institutions.</li><li>Assuming all people in a collectivist country are identical or lack personal agency.</li><li>Translating an English questionnaire word-for-word without testing conceptual equivalence.</li><li>Dismissing cross-cultural differences as &#39;noise&#39; rather than meaningful psychological data.</li><li>Overlooking socioeconomic status, urban/rural ecology, and religion as vital cultural dimensions.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Explain why a standardized depression scale developed in North America might underestimate distress in a culture where emotional suffering is commonly expressed through physical fatigue or bodily pain.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Sociocultural and cross-cultural perspectives demonstrate that human mind and culture co-evolve. Accounting for cultural self-construal, emic meanings, and WEIRD sampling limits makes psychological science more accurate and clinically effective.</p>"
+        }
+      ]
+    },
+    "cat_01_u02_p06": {
+      "title": "Cognitive Revolution: Information Processing and Mental Representations",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.390Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>The cognitive revolution of the mid-20th century restored internal mental processes—attention, memory, language, and problem solving—to the center of scientific psychology by modeling the mind as an active information-processing system using objective experimental paradigms.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Explain the historical factors in the 1950s–1960s that triggered the cognitive revolution.</li><li>Describe the information-processing metaphor comparing human cognition to computational systems.</li><li>Identify landmark contributions by George Miller, Noam Chomsky, Ulric Neisser, and Herbert Simon.</li><li>Explain how cognitive psychologists infer mental representations objectively without relying on naive introspection.</li><li>Trace the evolution from classical cognitivism to cognitive neuroscience and 4E cognition.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Information Processing Model:</strong> Treats the mind as encoding, transforming, storing, and retrieving symbolic representations through stages such as sensory memory, working memory, and long-term memory.</p><p><strong>Magical Number Seven:</strong> George Miller&#39;s 1956 paper demonstrating fixed capacity limits in human short-term memory (7±2 items) overcome through chunking.</p><p><strong>Chomsky Critique 1959:</strong> Noam Chomsky&#39;s rebuttal of Skinner&#39;s Verbal Behavior, arguing that generative syntax and novel sentences cannot be explained by simple reinforcement alone.</p><p><strong>Mental Representations:</strong> Internal cognitive structures—schemas, prototypes, mental imagery, and semantic networks—that mediate between stimulus and response.</p><p><strong>Mental Chronometry:</strong> Using reaction times and accuracy errors (e.g., Stroop task, Sternberg memory scanning) to map internal processing stages.</p><p><strong>Cognitive Neuroscience:</strong> Combining cognitive tasks with neuroimaging (fMRI, EEG, ERP) and lesion studies to link mental operations to brain networks.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Methodological rigor: kept behaviorism&#39;s experimental control while opening the &#39;black box&#39; of mind.</li><li>Interdisciplinary birth: united psychology, computer science (AI), linguistics, and neuroscience.</li><li>Active mind view: learners actively interpret, organize, and reconstruct input via schemas.</li><li>Quantitative modeling: used reaction-time distributions, error rates, and computational simulations.</li><li>Clinical offshoot: fueled Aaron Beck&#39;s Cognitive Therapy and modern CBT.</li><li>Self-critique: evolved to incorporate emotion, embodiment, and ecological context.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Behaviorism:</strong> Treated internal mental states as an unobservable &#39;black box&#39; (S → R) outside scientific explanation.</p><p><strong>Cognitive Psychology:</strong> Models internal representations and operations (S → Organism/Information Processing → R) tested via objective behavioral and neural metrics.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Schema:</strong> An organized mental framework of prior knowledge that guides attention, interpretation, and memory reconstruction.</p><p><strong>Chunking:</strong> Grouping separate bits of information into meaningful higher-order units to expand working-memory capacity.</p><p><strong>Cognitive Architecture:</strong> The overall functional organization of memory stores, executive control, and processing pathways.</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How does the Stroop task objectively measure internal cognitive conflict without introspection?</p><ol><li>Present color words printed in incongruent ink colors (e.g., &#39;RED&#39; printed in blue ink) and ask participants to name the ink color.</li><li>Observe slower reaction times and more errors on incongruent trials compared to congruent trials.</li><li>Infer automatic lexical reading interfering with controlled color-naming attention.</li></ol><p><strong>Critical Caution:</strong> The computer metaphor is a useful model, not a literal equivalence—human cognition is biological, emotional, noisy, and embodied rather than pure silicon logic.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Cognitive Behavioral Therapy (CBT) targeting maladaptive schemas and cognitive distortions.</li><li>Human-computer interaction (HCI), UX design, and cognitive-load reduction in interfaces.</li><li>Evidence-based study techniques (spaced retrieval, dual coding, chunking) in education.</li><li>Artificial intelligence, natural language processing, and neural-network modeling.</li><li>Neuropsychological assessment of executive function and memory disorders.</li><li>Judgment and decision-making research in behavioral economics.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Assuming the cognitive revolution returned to Titchener&#39;s introspection—it used objective reaction times, recall scores, and error patterns.</li><li>Believing cognitive psychology ignores the brain; modern cognitive neuroscience integrates both.</li><li>Thinking human memory works like a computer hard drive—human memory is reconstructive and associative.</li><li>Overlooking Ulric Neisser&#39;s 1967 textbook *Cognitive Psychology* that named and unified the field.</li><li>Treating cognition as purely &#39;cold&#39; logic while ignoring emotion-cognition interaction.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Explain how chunking helps a student remember a 10-digit phone number or a complex psychology concept list despite working-memory capacity limits.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>The cognitive revolution legitimized the scientific study of mental representations and internal processing using rigorous experimental methods and computational analogies, transforming psychology, therapy, education, and AI.</p>"
+        }
+      ]
+    },
+    "cat_01_u02_p05": {
+      "title": "Humanistic Perspective: Maslow and Carl Rogers",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.390Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>The humanistic perspective—led by Abraham Maslow and Carl Rogers—is the &#39;Third Force&#39; in psychology that emphasizes human freedom, subjective meaning, innate potential for growth, and the whole person rather than unconscious determinism or mechanical conditioning.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Explain why humanistic psychology emerged as the &#39;Third Force&#39; opposing psychoanalysis and behaviorism.</li><li>Describe Abraham Maslow&#39;s hierarchy of needs, self-actualization, and peak experiences.</li><li>Explain Carl Rogers&#39;s person-centered theory: self-concept, congruence, and unconditional positive regard.</li><li>Identify the core therapist conditions Rogers proposed for therapeutic growth.</li><li>Evaluate humanistic psychology&#39;s enduring clinical impact alongside its empirical limitations.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Third Force:</strong> Humanism&#39;s historical position rejecting both Freud&#39;s pessimistic drive determinism and Skinner&#39;s environmental determinism.</p><p><strong>Actualizing Tendency:</strong> The innate biological and psychological drive toward growth, autonomy, and fulfillment of one&#39;s potential.</p><p><strong>Hierarchy Of Needs Maslow:</strong> A motivational progression from deficiency needs (physiological, safety, belonging, esteem) toward growth needs (self-actualization and self-transcendence).</p><p><strong>Self Concept And Congruence Rogers:</strong> Mental health depends on alignment (congruence) between the real self, ideal self, and lived experience.</p><p><strong>Unconditional Positive Regard:</strong> Accepting and valuing a person without conditions of worth, freeing them from defensive self-distortion.</p><p><strong>Core Therapeutic Conditions:</strong> Rogers&#39;s triad for client change: empathy, congruence (genuineness), and unconditional positive regard.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Phenomenological focus: prioritizes the individual&#39;s subjective frame of reference.</li><li>Optimistic view of human nature: assumes people are inherently constructive when given supportive conditions.</li><li>Client-centered autonomy: views the client—not the therapist—as the expert on their own growth.</li><li>Holistic emphasis: studies meaning, values, creativity, love, and peak experiences.</li><li>Qualitative inclination: favored idiographic case understanding over reductionist lab experiments.</li><li>Modern successor: directly inspired positive psychology and motivational interviewing.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Psychoanalysis And Behaviorism:</strong> View behavior as largely determined by unconscious past conflicts or external reinforcement contingencies.</p><p><strong>Humanistic Psychology:</strong> Emphasizes conscious agency, free choice, future-oriented meaning, and authentic self-expression.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Unconditional Positive Regard:</strong> Total acceptance of a person&#39;s worth regardless of specific behaviors or achievements.</p><p><strong>Conditions Of Worth:</strong> Implicit or explicit rules (&#39;I am lovable only if I am perfect&#39;) that create incongruence and anxiety.</p><p><strong>Self Actualization:</strong> Ongoing process of realizing one&#39;s unique capacities, creativity, and authenticity.</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How would a person-centered therapist work with a client experiencing severe career anxiety?</p><ol><li>Avoid prescribing quick solutions or diagnosing unconscious drives.</li><li>Offer accurate empathic reflection, genuineness, and unconditional positive regard.</li><li>Help the client notice internalized &#39;conditions of worth&#39; (e.g., living out parental expectations rather than personal values).</li><li>Support greater congruence between the client&#39;s authentic values and career choices.</li></ol><p><strong>Critical Caution:</strong> Later cross-cultural research showed Maslow&#39;s hierarchy is not a rigid universal step-ladder; people often pursue belonging, creativity, or moral ideals even under severe physical deprivation.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Person-centered counseling and active listening training across clinical and helping professions.</li><li>Motivational interviewing for addiction and health-behavior change.</li><li>Student-centered education and supportive classroom climates.</li><li>Employee engagement and autonomy-supportive leadership.</li><li>Common-factors psychotherapy research confirming the therapeutic alliance as a top predictor of outcome.</li><li>Positive psychology&#39;s empirical study of meaning and flourishing.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Assuming Maslow proved his hierarchy with large representative experiments—he studied small biographical samples of high-functioning individuals.</li><li>Confusing unconditional positive regard with approving harmful behavior—it accepts the *person&#39;s worth*, not every action.</li><li>Treating humanistic therapy as &#39;just chatting&#39;—accurate empathy and congruence require disciplined clinical skill.</li><li>Assuming self-actualization is a static endpoint rather than an ongoing process.</li><li>Ignoring how humanistic psychology&#39;s vague constructs challenged empirical measurement.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Identify one &#39;condition of worth&#39; someone might internalize in school or family life, and explain how it could create incongruence between their real self and ideal self.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Maslow and Rogers restored human agency, subjective meaning, and growth potential to psychology. Their emphasis on empathy, congruence, and unconditional positive regard remains central to psychotherapy and education.</p>"
+        }
+      ]
+    },
+    "cat_01_u02_p04": {
+      "title": "Behaviorism: Watson, Pavlov, and Skinner",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.390Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>Behaviorism is a major psychological perspective—launched by John B. Watson, rooted in Ivan Pavlov&#39;s conditioning research, and extended by B.F. Skinner—that defines psychology as the objective science of observable behavior shaped by environmental stimuli and reinforcement histories.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Explain John B. Watson&#39;s 1913 Behaviorist Manifesto and why he rejected introspection.</li><li>Summarize Ivan Pavlov&#39;s classical conditioning contribution and its role in behavioral learning.</li><li>Describe B.F. Skinner&#39;s radical behaviorism, operant conditioning, and schedules of reinforcement.</li><li>Distinguish methodological behaviorism (Watson) from radical behaviorism (Skinner).</li><li>Evaluate behaviorism&#39;s enduring strengths in experimental control and therapy alongside its cognitive limitations.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Behaviorist Manifesto 1913:</strong> Watson&#39;s call to abandon consciousness and introspection in favor of predicting and controlling observable stimulus-response (S-R) behavior.</p><p><strong>Classical Conditioning Pavlov:</strong> Associative learning in which a neutral stimulus (CS) paired with an unconditioned stimulus (US) comes to elicit a conditioned response (CR).</p><p><strong>Little Albert Study:</strong> Watson and Rayner&#39;s ethically controversial demonstration of conditioned emotional fear in an infant and stimulus generalization.</p><p><strong>Operant Conditioning Skinner:</strong> Learning in which the probability of a voluntary behavior is increased by reinforcement or decreased by punishment.</p><p><strong>Radical Behaviorism:</strong> Skinner&#39;s philosophy treating private events (thoughts, feelings) as covert behaviors subject to the same environmental contingencies, not as causal inner agents.</p><p><strong>Three Term Contingency:</strong> Antecedent (discriminative stimulus) → Behavior (operant response) → Consequence (reinforcer or punisher).</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Strict objectivity: prioritized publicly measurable behavior and environmental events.</li><li>Environmental determinism: emphasized learning history over innate traits or unobservable mental states.</li><li>Experimental precision: introduced Skinner boxes, cumulative recorders, and single-subject reversal designs.</li><li>Evolutionary continuity: studied learning laws across pigeons, rats, and humans.</li><li>Clinical translation: birthed behavior therapy, systematic desensitization, and Applied Behavior Analysis (ABA).</li><li>Cognitive catalyst: inability to fully explain language (Chomsky vs. Skinner) and latent learning sparked the cognitive revolution.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Classical Conditioning Pavlov:</strong> Involuntary, elicited respondent behavior driven by stimulus-stimulus pairing before the response.</p><p><strong>Operant Conditioning Skinner:</strong> Voluntary, emitted behavior shaped by consequences occurring after the response.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Positive Reinforcement:</strong> Adding a desirable stimulus after a behavior to increase its future frequency.</p><p><strong>Negative Reinforcement:</strong> Removing an aversive stimulus after a behavior to increase its future frequency (NOT punishment).</p><p><strong>Punishment:</strong> Adding an aversive stimulus or removing a desirable one to decrease a behavior&#39;s future frequency.</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How does a behaviorist explain persistent slot-machine gambling?</p><ol><li>Identify the operant behavior: inserting money and pulling the lever/pressing spin.</li><li>Identify the schedule: variable-ratio (VR) reinforcement, delivering payouts after an unpredictable number of responses.</li><li>Observe the behavioral law: VR schedules produce high, steady response rates and extreme resistance to extinction.</li><li>Design behavioral intervention: alter environmental cues, remove immediate reinforcement access, and reinforce alternative routines.</li></ol><p><strong>Critical Caution:</strong> Strict behaviorism neglects how cognitive beliefs (such as the gambler&#39;s fallacy) also sustain gambling even during long losing streaks.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Applied Behavior Analysis (ABA) for autism spectrum skill building and communication.</li><li>Exposure therapy and systematic desensitization for phobias, panic, and OCD.</li><li>Classroom token economies, immediate feedback, and programmed instruction.</li><li>Organizational Behavior Management (OBM) and habit-formation app design.</li><li>Animal training and comparative learning laboratories.</li><li>Behavioral activation therapy for depression.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Confusing negative reinforcement with punishment—negative reinforcement *increases* behavior by removing something unpleasant.</li><li>Assuming Skinner denied the existence of thoughts; he treated thoughts as covert behaviors rather than independent causes.</li><li>Believing Pavlov was a psychologist—he was a Russian physiologist whose digestion research uncovered classical conditioning.</li><li>Ignoring biological constraints on learning (taste aversion, instinctive drift).</li><li>Thinking behaviorism is obsolete; behavioral principles remain core to clinical CBT and neuroscience of reward.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Give one concrete daily example of negative reinforcement and one of positive punishment, clearly labeling the behavior, consequence, and effect on future behavior.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Behaviorism transformed psychology into a rigorous laboratory science of observable learning, establishing classical and operant conditioning laws that still power clinical behavior therapy, education, and habit science.</p>"
+        }
+      ]
+    },
+    "cat_01_u02_p03": {
+      "title": "Neo-Freudian Developments: Jung, Adler, Horney, and Erikson",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.392Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>Neo-Freudian developments encompass post-Freudian psychodynamic theories—led by Carl Jung, Alfred Adler, Karen Horney, and Erik Erikson—that deemphasized biological libido in favor of social relationships, cultural context, ego agency, and lifespan growth.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Explain why Neo-Freudians retained unconscious dynamics while rejecting Freud&#39;s strict sexual-drive determinism.</li><li>Describe Carl Jung&#39;s analytical psychology: collective unconscious, archetypes, and psychological types.</li><li>Explain Alfred Adler&#39;s individual psychology: inferiority feelings, striving for superiority, and social interest.</li><li>Summarize Karen Horney&#39;s sociocultural critique, basic anxiety, and neurotic coping trends.</li><li>Trace Erik Erikson&#39;s shift from psychosexual stages to eight lifespan psychosocial crises.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Collective Unconscious Jung:</strong> An inherited, universal layer of the unconscious containing shared ancestral themes and archetypes (persona, shadow, anima/animus, self).</p><p><strong>Individual Psychology Adler:</strong> Focuses on holistic unity, overcoming universal inferiority feelings through striving for competence/superiority, and healthy social interest (Gemeinschaftsgefuhl).</p><p><strong>Basic Anxiety Horney:</strong> A child&#39;s feeling of isolation and helplessness in a potentially hostile world, driving three neurotic trends: moving toward, against, or away from people.</p><p><strong>Feminist Psychoanalytic Critique:</strong> Horney rejected Freud&#39;s &#39;penis envy,&#39; arguing that cultural power inequalities—not anatomy—shaped women&#39;s psychological struggles.</p><p><strong>Psychosocial Stages Erikson:</strong> Eight lifespan developmental stages (from trust vs. mistrust to integrity vs. despair) emphasizing ego identity and social tasks across adulthood.</p><p><strong>Ego Psychology:</strong> Shifting clinical focus from id instincts to the ego&#39;s adaptive, reality-testing, and identity-building capacities.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Social and cultural shift: replaced biological instinct determinism with interpersonal and cultural forces.</li><li>Lifespan perspective: Erikson and Jung emphasized midlife and late-life psychological development.</li><li>Optimistic agency: Adler emphasized conscious goals, lifestyle choices, and creative selfhood.</li><li>Personality typology legacy: Jung&#39;s introversion-extraversion dimension entered mainstream trait psychology.</li><li>Gender critique: Horney pioneered sociocultural analysis of gender roles in mental health.</li><li>Relational bridge: paved the way for object-relations and interpersonal therapies.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Freud:</strong> Behavior driven primarily by past psychosexual instincts (id) and biological tension reduction.</p><p><strong>Neo Freudians:</strong> Behavior shaped by social belonging (Adler), cultural security (Horney), symbolic individuation (Jung), and lifespan identity (Erikson).</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Personal Unconscious:</strong> Forgotten or repressed individual experiences unique to one person (Jung).</p><p><strong>Collective Unconscious:</strong> Universal, inherited predispositions and mythic archetypes shared across humanity (Jung).</p><p><strong>Social Interest:</strong> Innate potential for empathy, cooperation, and contributing to community well-being (Adler).</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How would Alfred Adler and Karen Horney differently interpret a perfectionistic, hyper-competitive college student?</p><ol><li>Adlerian lens: examine deep feelings of inferiority and whether the student is overcompensating for personal power rather than healthy social interest.</li><li>Horneyan lens: identify early basic anxiety leading to a &#39;moving against people&#39; strategy (seeking power and admiration to feel safe).</li><li>Eriksonian lens: check whether the student is struggling with industry vs. inferiority or identity vs. role confusion.</li></ol><p><strong>Critical Caution:</strong> Adler&#39;s birth-order hypotheses and Jung&#39;s collective archetypes remain largely unverified or mixed in modern empirical trait research, whereas Erikson&#39;s identity framework has strong empirical support.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Adlerian school counseling, parenting education, and encouragement-based classroom management.</li><li>Eriksonian lifespan frameworks in adolescent identity counseling and geriatric care.</li><li>Introversion-extraversion measurement in modern Big Five personality assessment (originally popularized by Jung).</li><li>Interpersonal and culturally sensitive psychotherapy informed by Horney.</li><li>Career and midlife transition coaching grounded in individuation and generativity.</li><li>Competitive exam mastery of Neo-Freudian theorists and constructs.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Confusing Adler&#39;s &#39;striving for superiority&#39; with selfish dominance—he meant striving for competence and growth, ideally guided by social interest.</li><li>Assuming Myers-Briggs (MBTI) is scientifically equivalent to modern Big Five trait psychology.</li><li>Thinking Erikson&#39;s stages end in adolescence—three of his eight stages span adulthood and old age.</li><li>Overlooking Karen Horney&#39;s foundational role in feminist psychology and interpersonal theory.</li><li>Treating Neo-Freudians as a single uniform group rather than distinct theorists.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Match each Neo-Freudian theorist (Jung, Adler, Horney, Erikson) to one core concept and explain in one sentence how it differs from Freud.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Neo-Freudians preserved Freud&#39;s attention to unconscious conflict and early experience while pivoting toward culture, social belonging, ego identity, and lifelong development. Their theories humanized psychoanalysis and bridged it to modern personality and developmental psychology.</p>"
+        }
+      ]
+    },
+    "cat_01_u02_p02": {
+      "title": "Psychodynamic Perspective: Freud's Unconscious and Ego Defenses",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.392Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>The psychodynamic perspective, originated by Sigmund Freud, proposes that human thoughts, emotions, and symptoms are driven largely by unconscious motives, early childhood experiences, and ongoing intrapsychic conflicts among biological drives, reality constraints, and internalized moral standards.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Explain Sigmund Freud&#39;s topographic model (conscious, preconscious, unconscious) and psychic determinism.</li><li>Describe the structural model of personality: id, ego, and superego.</li><li>Identify major ego defense mechanisms and explain how they reduce intrapsychic anxiety.</li><li>Summarize Freud&#39;s psychosexual stages of development and the concept of fixation.</li><li>Evaluate the clinical insights and scientific limitations of classical psychoanalysis.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Unconscious Mind:</strong> A vast reservoir of repressed memories, unacceptable impulses, and desires outside awareness that nevertheless shapes dreams, slips, and symptoms.</p><p><strong>Psychic Determinism:</strong> The assumption that no mental event is accidental—slips of the tongue (parapraxes), dreams, and neurotic symptoms have unconscious causes.</p><p><strong>Id Ego Superego:</strong> Id operates on the pleasure principle; ego mediates reality via the reality principle; superego enforces internalized moral ideals and guilt.</p><p><strong>Defense Mechanisms:</strong> Unconscious ego strategies (e.g., repression, projection, reaction formation, rationalization, displacement, sublimation) that distort reality to ward off anxiety.</p><p><strong>Psychosexual Stages:</strong> Oral, anal, phallic, latency, and genital stages; unresolved conflict or overgratification leads to fixation.</p><p><strong>Free Association And Transference:</strong> Clinical methods where uncensored verbalization and emotional projection onto the therapist reveal unconscious conflict.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Conflict-driven model: views personality as a dynamic balance of competing forces.</li><li>Developmental emphasis: places decisive weight on early childhood attachment and trauma.</li><li>Clinical origin: built from case studies of hysteria and neurosis rather than laboratory experiments.</li><li>Symbolic interpretation: treats dreams (&#39;royal road to the unconscious&#39;) as having manifest and latent content.</li><li>Adaptive vs. rigid defenses: mature defenses like sublimation channel impulses constructively.</li><li>Falsifiability debate: criticized by Karl Popper and empirical researchers for post-hoc, untestable claims.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Classical Psychoanalysis:</strong> Emphasizes biological sexual/aggressive drives (Eros/Thanatos), early psychosexual stages, and long-term couch analysis.</p><p><strong>Modern Psychodynamic Research:</strong> Focuses on implicit cognitive-affective processes, attachment representations, and time-limited relational therapy.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Repression:</strong> Unconsciously pushing threatening impulses or memories out of awareness.</p><p><strong>Suppression:</strong> Consciously and deliberately choosing to set aside an unwanted thought temporarily.</p><p><strong>Projection:</strong> Attributing one&#39;s own unacceptable impulses or feelings onto another person.</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> How would a psychodynamic clinician explain a student who angrily criticizes a professor right after receiving a poor grade from a strict parent?</p><ol><li>Identify primary threat: direct anger toward the parent triggers overwhelming guilt or fear of rejection.</li><li>Identify ego defense: displacement redirects hostility onto a safer authority figure (the professor).</li><li>Identify secondary defense: rationalization (&#39;the professor&#39;s exam was unfair&#39;) protects self-esteem.</li><li>Therapeutic goal: bring the displaced pattern into conscious insight so it can be processed directly.</li></ol><p><strong>Critical Caution:</strong> Modern cognitive science confirms that much mental processing is nonconscious, but this &#39;cognitive unconscious&#39; differs from Freud&#39;s drive-laden repressed unconscious.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>Psychodynamic and brief relational psychotherapies for chronic interpersonal patterns.</li><li>Understanding transference and countertransference in clinical supervision.</li><li>Recognizing defense mechanisms (denial, projection, intellectualization) in medical and crisis settings.</li><li>Projective assessment traditions (TAT, Rorschach) in clinical personality formulation.</li><li>Attachment-informed developmental and clinical interventions.</li><li>Literary, cultural, and biographical analysis.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Confusing repression (unconscious) with suppression (conscious).</li><li>Assuming all defenses are pathological—sublimation and humor are mature, adaptive defenses.</li><li>Treating Freud&#39;s metaphors (id, ego, superego) as literal anatomical brain structures.</li><li>Accepting unverified recovered-memory claims without corroboration.</li><li>Dismissing the entire psychodynamic tradition while ignoring empirically supported modern psychodynamic therapies.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Distinguish between displacement, reaction formation, and sublimation using one brief everyday example for each.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Freud&#39;s psychodynamic perspective introduced the unconscious mind, intrapsychic conflict, defense mechanisms, and early developmental shaping of adult personality. While classical drive theory lacked falsifiability, its core insights into nonconscious motivation and defensive coping endure in modern clinical practice.</p>"
+        }
+      ]
+    },
+    "cat_01_u02_p01": {
+      "title": "Gestalt Psychology: Wertheimer, Koffka, and Kohler",
+      "unitTitle": "Classical and Modern Perspectives in Psychology",
+      "tier": "Beginner",
+      "source": "PL Studio OTA",
+      "savedAt": "2026-12-12T14:14:49.393Z",
+      "sections": [
+        {
+          "title": "Core Definition",
+          "html": "<p>Gestalt psychology is a German school of thought founded by Max Wertheimer, Kurt Koffka, and Wolfgang Kohler that emphasizes holistic organization, arguing that conscious experience and perception are structured wholes that cannot be reduced to isolated sensory elements.</p>"
+        },
+        {
+          "title": "Learning Objectives",
+          "html": "<ul><li>Explain the core Gestalt thesis that &#39;the whole is other than the sum of its parts.&#39;</li><li>Describe Max Wertheimer&#39;s discovery of the phi phenomenon and its challenge to structuralism.</li><li>Identify Kurt Koffka&#39;s role in systematizing Gestalt developmental and perceptual principles.</li><li>Explain Wolfgang Kohler&#39;s insight learning experiments with chimpanzees on Tenerife.</li><li>Apply Gestalt principles to modern perception, problem solving, and clinical/UI design.</li></ul>"
+        },
+        {
+          "title": "Key Concepts",
+          "html": "<p><strong>Holism:</strong> Perceptual and cognitive experiences possess emergent structural properties (&#39;Gestalt&#39; = form or configuration) lost when dissected into raw sensations.</p><p><strong>Phi Phenomenon:</strong> Wertheimer&#39;s 1912 demonstration that two stationary lights flashing in rapid succession produce the vivid perception of smooth motion—disproving elemental sensationism.</p><p><strong>Pragnanz:</strong> The overarching Law of Good Figure: the brain organizes ambiguous sensory input into the simplest, most stable, symmetrical, and coherent form possible.</p><p><strong>Grouping Laws:</strong> Automatic perceptual rules including proximity, similarity, continuity, closure, and common fate.</p><p><strong>Insight Learning:</strong> Kohler&#39;s finding that apes (e.g., Sultan) solved multi-step tool problems through sudden cognitive restructuring (&#39;Aha!&#39; moment) rather than blind trial-and-error.</p><p><strong>Functional Fixedness:</strong> Karl Duncker&#39;s Gestalt concept showing how rigid perception of an object&#39;s usual function blocks creative problem solving.</p>"
+        },
+        {
+          "title": "Core Characteristics & Principles",
+          "html": "<ul><li>Anti-reductionist: opposed both Titchener&#39;s elemental structuralism and Watson&#39;s stimulus-response atomism.</li><li>Phenomenological observation: studied naive, natural perceptual experience rather than artificial trained introspection.</li><li>Nativistic organization: proposed innate brain-field dynamics (psychophysical isomorphism) organizing perception.</li><li>Problem-solving focus: linked perception directly to restructuring in creative thinking.</li><li>Experimental clarity: produced enduring visual demonstrations and grouping laws.</li><li>Broad influence: shaped modern cognitive psychology, social psychology (Kurt Lewin), and UX/UI design.</li></ul>"
+        },
+        {
+          "title": "Comparative Contrast",
+          "html": "<p><strong>Structuralism And Behaviorism:</strong> Built complex experience or behavior bottom-up from elementary sensations or S-R reflexes.</p><p><strong>Gestalt Psychology:</strong> Analyzed top-down holistic configurations, figure-ground organization, and sudden cognitive restructuring.</p>"
+        },
+        {
+          "title": "Conceptual Distinctions",
+          "html": "<p><strong>Figure Ground:</strong> Automatic perceptual separation of a focal object (figure) from its surrounding background (ground).</p><p><strong>Insight:</strong> Sudden comprehension of structural relationships among problem elements.</p><p><strong>Trial And Error:</strong> Gradual, incremental strengthening of successful responses across repeated attempts (Thorndike).</p>"
+        },
+        {
+          "title": "Applied Psychology Example",
+          "html": "<p><strong>Research Question:</strong> Why do we recognize a familiar melody even when it is played in a completely different musical key?</p><ol><li>Every individual note (sensory element) changes when transposed to a new key.</li><li>Yet the relational pattern—intervals, rhythm, and contour—remains invariant.</li><li>Gestalt theory explains that perception tracks relational form (Gestaltqualitat) rather than isolated absolute notes.</li></ol><p><strong>Critical Caution:</strong> The famous slogan is often misquoted as &#39;greater than the sum of its parts&#39;; Koffka specifically wrote &#39;other than the sum of its parts,&#39; emphasizing qualitative difference.</p>"
+        },
+        {
+          "title": "Purposes & Applications",
+          "html": "<ul><li>User-interface (UI) and data-visualization design using proximity, similarity, and closure.</li><li>Cognitive psychology of visual perception, object recognition, and scene segmentation.</li><li>Creativity and problem-solving training to overcome functional fixedness.</li><li>Kurt Lewin&#39;s Gestalt-inspired field theory in social and organizational psychology.</li><li>Gestalt therapy (Fritz Perls), though clinically distinct from classical experimental Gestalt psychology.</li><li>Educational instruction emphasizing conceptual structure over rote memorization.</li></ul>"
+        },
+        {
+          "title": "Common Methodological Errors",
+          "html": "<ul><li>Confusing classical Gestalt experimental psychology (Wertheimer, Koffka, Kohler) with Fritz Perls&#39;s Gestalt psychotherapy.</li><li>Misquoting Koffka&#39;s &#39;other than the sum of its parts&#39; as &#39;greater than.&#39;</li><li>Assuming Gestaltists denied learning—they argued perceptual organization constrains how learning and insight occur.</li><li>Overlooking Wolfgang Kohler&#39;s insight experiments in favor of only visual illusions.</li><li>Ignoring Karl Duncker&#39;s candle problem and functional fixedness as Gestalt contributions.</li></ul>"
+        },
+        {
+          "title": "Application Exercise",
+          "html": "<p>Look at any app screen on your phone and identify two Gestalt grouping laws (e.g., proximity and similarity) used to organize buttons or menus.</p>"
+        },
+        {
+          "title": "Lesson Recap",
+          "html": "<p>Gestalt psychology demonstrated that perception and problem solving operate on organized, meaningful wholes rather than isolated sensory atoms. Its laws of perceptual grouping and insight restructuring remain foundational in cognitive science and design.</p>"
+        }
+      ]
+    },
+    "cat_01_u01_p12": {
       "title": "Common Myths and Misconceptions About Psychology",
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.731Z",
+      "savedAt": "2026-12-12T14:14:49.393Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -56,12 +639,12 @@
         }
       ]
     },
-    "cat_11_u01_p11": {
+    "cat_01_u01_p11": {
       "title": "Basic Versus Applied Psychology",
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.731Z",
+      "savedAt": "2026-12-12T14:14:49.393Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -109,12 +692,12 @@
         }
       ]
     },
-    "cat_11_u01_p10": {
+    "cat_01_u01_p10": {
       "title": "Major Contemporary Subfields of Psychology",
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.731Z",
+      "savedAt": "2026-12-12T14:14:49.393Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -162,12 +745,12 @@
         }
       ]
     },
-    "cat_11_u01_p09": {
+    "cat_01_u01_p09": {
       "title": "Functionalism: William James and the Stream of Consciousness",
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.733Z",
+      "savedAt": "2026-12-12T14:14:49.393Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -215,12 +798,12 @@
         }
       ]
     },
-    "cat_11_u01_p08": {
+    "cat_01_u01_p08": {
       "title": "Structuralism: Edward Titchener and Systematic Introspection",
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.733Z",
+      "savedAt": "2026-12-12T14:14:49.393Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -273,7 +856,7 @@
       "unitTitle": "",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.733Z",
+      "savedAt": "2026-12-12T14:14:49.393Z",
       "sections": [
         {
           "title": "Birth of Scientific Psychology — Wilhelm Wundt and the Leipzig Lab (1879)",
@@ -281,12 +864,12 @@
         }
       ]
     },
-    "cat_11_u01_p06": {
+    "cat_01_u01_p06": {
       "title": "Early Psychophysics: Weber, Fechner, and Helmholtz",
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.733Z",
+      "savedAt": "2026-12-12T14:14:49.393Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -334,12 +917,12 @@
         }
       ]
     },
-    "cat_11_u01_p05": {
+    "cat_01_u01_p05": {
       "title": "Philosophical Roots: Plato, Aristotle, Descartes, Locke, and Kant",
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.733Z",
+      "savedAt": "2026-12-12T14:14:49.393Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -392,7 +975,7 @@
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.733Z",
+      "savedAt": "2026-12-12T14:14:49.394Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -445,7 +1028,7 @@
       "unitTitle": "",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.733Z",
+      "savedAt": "2026-12-12T14:14:49.394Z",
       "sections": [
         {
           "title": "Psychology as natural social science",
@@ -458,7 +1041,7 @@
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.734Z",
+      "savedAt": "2026-12-12T14:14:49.394Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -511,7 +1094,7 @@
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:56:02.734Z",
+      "savedAt": "2026-12-12T14:14:49.394Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -561,5 +1144,5 @@
     }
   },
   "terms": [],
-  "updatedAt": "2026-12-12T13:56:02.734Z"
+  "updatedAt": "2026-12-12T14:14:49.394Z"
 }
