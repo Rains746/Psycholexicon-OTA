@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.12.13.16",
+  "version": "2026.12.12.13.18",
   "announcement": "",
   "pricing": {},
   "articles": {
@@ -8,7 +8,7 @@
       "unitTitle": "",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:16:33.001Z",
+      "savedAt": "2026-12-12T13:18:27.962Z",
       "sections": [
         {
           "title": "Psychology as natural social science",
@@ -16,12 +16,12 @@
         }
       ]
     },
-    "cat_11_u01_p02": {
+    "cat_01_u01_p02": {
       "title": "From Soul and Mind to Consciousness and Behavior",
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:16:33.001Z",
+      "savedAt": "2026-12-12T13:18:27.962Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -74,7 +74,7 @@
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:16:33.001Z",
+      "savedAt": "2026-12-12T13:18:27.962Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -124,5 +124,5 @@
     }
   },
   "terms": [],
-  "updatedAt": "2026-12-12T13:16:33.001Z"
+  "updatedAt": "2026-12-12T13:18:27.963Z"
 }
