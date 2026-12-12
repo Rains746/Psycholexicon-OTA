@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.12.13.18",
+  "version": "2026.12.12.13.20",
   "announcement": "",
   "pricing": {},
   "articles": {
@@ -8,7 +8,7 @@
       "unitTitle": "",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:18:27.962Z",
+      "savedAt": "2026-12-12T13:20:06.601Z",
       "sections": [
         {
           "title": "Psychology as natural social science",
@@ -21,7 +21,7 @@
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:18:27.962Z",
+      "savedAt": "2026-12-12T13:20:06.602Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -74,7 +74,7 @@
       "unitTitle": "Nature, Scope, and Evolution of Psychology",
       "tier": "Beginner",
       "source": "PL Studio OTA",
-      "savedAt": "2026-12-12T13:18:27.962Z",
+      "savedAt": "2026-12-12T13:20:06.602Z",
       "sections": [
         {
           "title": "Core Definition",
@@ -124,5 +124,5 @@
     }
   },
   "terms": [],
-  "updatedAt": "2026-12-12T13:18:27.963Z"
+  "updatedAt": "2026-12-12T13:20:06.602Z"
 }
