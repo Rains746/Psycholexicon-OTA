@@ -1,7 +1,14 @@
 {
-  "version": "2026.12.12.18.39",
+  "version": "2026.12.13.08.38",
   "announcement": "",
   "announcements": [
+    {
+      "id": "ann_mxllcjg7",
+      "tag": "New",
+      "date": "2026-12-13",
+      "title": "Weekend mock test",
+      "body": "Every week we are planning to have to MCQ's, if you want to Join you can choose any plan, and stay with us."
+    },
     {
       "id": "ann_curriculum_v2",
       "tag": "New",
@@ -1422,5 +1429,5 @@
     }
   ],
   "terms": [],
-  "updatedAt": "2026-12-12T18:39:21.704Z"
+  "updatedAt": "2026-12-13T08:38:28.069Z"
 }
