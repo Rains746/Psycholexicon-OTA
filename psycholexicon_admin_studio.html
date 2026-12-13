@@ -114,8 +114,6 @@
       <button class="tab-btn active" data-tab="apps" onclick="setTab('apps')">Apps</button>
       <button class="tab-btn" data-tab="articles" onclick="setTab('articles')">Articles</button>
       <button class="tab-btn" data-tab="keys" onclick="setTab('keys')">Keys &amp; Names</button>
-      <button class="tab-btn" data-tab="announcements" onclick="setTab('announcements')">Announcements</button>
-      <button class="tab-btn" data-tab="mcqs" onclick="setTab('mcqs')">Premium MCQs</button>
       <button class="tab-btn" data-tab="sync" onclick="setTab('sync')">Publish / Sync</button>
     </nav>
 
@@ -128,149 +126,16 @@
       ARTICLES: 'pls_articles_v1',
       KEYS: 'pls_keys_v1',
       CONFIG: 'pls_config_v1',
-      MCQS: 'pls_premium_mcqs_v1',
-      ANNOUNCEMENTS: 'pls_announcements_v1',
     };
-
-
-
-    const DEFAULT_STUDIO_ANNOUNCEMENTS = [
-      {
-        id: 'ann_curriculum_v2',
-        tag: 'New',
-        date: '2026-12-12',
-        title: '6-Stage Curriculum & Syllabus Architecture Live',
-        body: 'All 20 psychology categories now include 6 progressive stages (602 units, 10,038 parts) with Unit Syllabus Architecture and per-part Lesson Blueprints.'
-      },
-      {
-        id: 'ann_mcq_sync',
-        tag: 'Study',
-        date: '2026-12-12',
-        title: '10-Question Post-Reading MCQs & Game Sync',
-        body: 'Complete any part to unlock its 10-question diagnostic MCQ and sync mastered topics directly into the Game Engine.'
-      }
-    ];
-    let editAnnIdx = -1;
-
-    function getStudioAnnouncements() {
-      const saved = read(SK.ANNOUNCEMENTS, null);
-      return Array.isArray(saved) ? saved : DEFAULT_STUDIO_ANNOUNCEMENTS.slice();
-    }
-
-    function saveStudioAnnouncement() {
-      const tag = (document.getElementById('ann-tag').value || 'Update').trim();
-      const date = (document.getElementById('ann-date').value || new Date().toISOString().slice(0, 10)).trim();
-      const title = (document.getElementById('ann-title').value || '').trim();
-      const body = (document.getElementById('ann-body').value || '').trim();
-      if (!title || !body) { toast('Enter both announcement title and message'); return; }
-      const list = getStudioAnnouncements();
-      const item = {
-        id: (editAnnIdx >= 0 && list[editAnnIdx] && list[editAnnIdx].id) ? list[editAnnIdx].id : ('ann_' + Date.now().toString(36)),
-        tag,
-        date,
-        title,
-        body
-      };
-      if (editAnnIdx >= 0 && list[editAnnIdx]) {
-        list[editAnnIdx] = item;
-        editAnnIdx = -1;
-        toast('Announcement updated');
-      } else {
-        list.unshift(item);
-        toast('Announcement added');
-      }
-      write(SK.ANNOUNCEMENTS, list);
-      render();
-    }
-
-    function deleteStudioAnnouncement(idx) {
-      const list = getStudioAnnouncements();
-      list.splice(idx, 1);
-      if (editAnnIdx === idx) editAnnIdx = -1;
-      write(SK.ANNOUNCEMENTS, list);
-      toast('Announcement deleted');
-      render();
-    }
-
-    function moveStudioAnnouncement(idx, dir) {
-      const list = getStudioAnnouncements();
-      const target = idx + dir;
-      if (target < 0 || target >= list.length) return;
-      const tmp = list[idx];
-      list[idx] = list[target];
-      list[target] = tmp;
-      write(SK.ANNOUNCEMENTS, list);
-      render();
-    }
-
-    function resetStudioAnnouncements() {
-      write(SK.ANNOUNCEMENTS, DEFAULT_STUDIO_ANNOUNCEMENTS.slice());
-      editAnnIdx = -1;
-      toast('Restored default announcements');
-      render();
-    }
-
-    const DEFAULT_STUDIO_MCQS = [{"id": "PMQ-001", "cat": "General Psychology", "diff": "Beginner", "q": "Who established the first formal experimental psychology laboratory in Leipzig in 1879?", "opts": ["William James", "Wilhelm Wundt", "Edward Titchener", "Hermann Ebbinghaus"], "ans": 1, "exp": "Wilhelm Wundt founded the Leipzig laboratory in 1879, marking psychology's emergence as an independent experimental science."}, {"id": "PMQ-002", "cat": "General Psychology", "diff": "Beginner", "q": "Which early school of psychology emphasized the adaptive purpose of consciousness rather than its static elements?", "opts": ["Structuralism", "Functionalism", "Psychoanalysis", "Gestaltism"], "ans": 1, "exp": "Functionalism, championed by William James and John Dewey, focused on how mental processes help organisms adapt."}, {"id": "PMQ-003", "cat": "General Psychology", "diff": "Intermediate", "q": "In scientific psychology, which goal focuses on identifying the underlying mechanisms or causes of a behavior?", "opts": ["Description", "Explanation", "Prediction", "Control"], "ans": 1, "exp": "Description records what happens, whereas explanation identifies why and under what causal conditions it occurs."}, {"id": "PMQ-004", "cat": "General Psychology", "diff": "Intermediate", "q": "Which perspective argues that behavior is shaped primarily by unconscious conflicts and early childhood experiences?", "opts": ["Humanistic", "Cognitive", "Psychodynamic", "Evolutionary"], "ans": 2, "exp": "The psychodynamic perspective emphasizes unconscious drives, defense mechanisms, and early relational templates."}, {"id": "PMQ-005", "cat": "General Psychology", "diff": "Advanced", "q": "Which philosophical stance holds that mind and body are two aspects of a single underlying substance?", "opts": ["Cartesian dualism", "Double-aspect monism", "Epiphenomenalism", "Radical behaviorism"], "ans": 1, "exp": "Spinoza's double-aspect monism treats mental and physical phenomena as two perspectives on one reality."}, {"id": "PMQ-006", "cat": "Cognitive Psychology", "diff": "Beginner", "q": "George Miller's classic 1956 paper argued that immediate short-term memory capacity is roughly:", "opts": ["3 ± 1 items", "7 ± 2 chunks", "12 ± 3 words", "Unlimited for 30 seconds"], "ans": 1, "exp": "Miller demonstrated that working span holds roughly 7 ± 2 meaningful chunks."}, {"id": "PMQ-007", "cat": "Cognitive Psychology", "diff": "Intermediate", "q": "In Baddeley and Hitch's working memory model, which component integrates multimodal information with long-term memory?", "opts": ["Phonological loop", "Visuospatial sketchpad", "Episodic buffer", "Sensory register"], "ans": 2, "exp": "The episodic buffer (added in 2000) binds visual, verbal, and temporal info into coherent episodes."}, {"id": "PMQ-008", "cat": "Cognitive Psychology", "diff": "Intermediate", "q": "Judging an event's probability by how easily examples come to mind reflects which heuristic?", "opts": ["Representativeness heuristic", "Availability heuristic", "Anchoring bias", "Base-rate fallacy"], "ans": 1, "exp": "Tversky and Kahneman's availability heuristic equates retrieval ease with frequency."}, {"id": "PMQ-009", "cat": "Cognitive Psychology", "diff": "Advanced", "q": "Which phenomenon demonstrates that reading is automatic and interferes with naming incongruent ink colors?", "opts": ["Posner cueing", "Stroop effect", "Simon effect", "Attentional blink"], "ans": 1, "exp": "The Stroop effect shows involuntary word reading slows color naming when word and ink conflict."}, {"id": "PMQ-010", "cat": "Cognitive Psychology", "diff": "Advanced", "q": "Which 4E cognition claim argues that external tools like notebooks can be constitutive parts of a cognitive process?", "opts": ["Embodied cognition", "Enactive cognition", "Extended mind", "Embedded cognition"], "ans": 2, "exp": "Clark and Chalmers's Extended Mind thesis argues cognition can span brain, body, and external artifacts."}, {"id": "PMQ-011", "cat": "Biological Psychology", "diff": "Beginner", "q": "Which glial cells form the myelin sheath around axons in the central nervous system?", "opts": ["Schwann cells", "Oligodendrocytes", "Astrocytes", "Microglia"], "ans": 1, "exp": "Oligodendrocytes myelinate CNS axons; Schwann cells myelinate peripheral axons."}, {"id": "PMQ-012", "cat": "Biological Psychology", "diff": "Intermediate", "q": "During an action potential, rapid depolarization is driven primarily by the influx of which ion?", "opts": ["Potassium (K+)", "Chloride (Cl-)", "Sodium (Na+)", "Magnesium (Mg2+)"], "ans": 2, "exp": "Voltage-gated Na+ channels open at threshold, causing rapid Na+ influx and membrane depolarization."}, {"id": "PMQ-013", "cat": "Biological Psychology", "diff": "Intermediate", "q": "Damage to Wernicke's area in the left posterior superior temporal gyrus typically produces:", "opts": ["Nonfluent, telegraphic speech with intact comprehension", "Fluent speech with impaired comprehension and paraphasias", "Pure word blindness without speech deficits", "Inability to repeat words despite intact comprehension"], "ans": 1, "exp": "Wernicke's aphasia features fluent, grammatical output that lacks meaning alongside poor comprehension."}, {"id": "PMQ-014", "cat": "Biological Psychology", "diff": "Advanced", "q": "Which receptor acts as a molecular coincidence detector essential for hippocampal Long-Term Potentiation (LTP)?", "opts": ["GABA-A receptor", "NMDA glutamate receptor", "D2 dopamine receptor", "5-HT1A serotonin receptor"], "ans": 1, "exp": "NMDA receptors require both presynaptic glutamate binding and postsynaptic depolarization to expel the Mg2+ block."}, {"id": "PMQ-015", "cat": "Biological Psychology", "diff": "Advanced", "q": "In the HPA stress axis, the anterior pituitary releases which hormone to stimulate adrenal cortisol secretion?", "opts": ["CRH", "ACTH", "Epinephrine", "Oxytocin"], "ans": 1, "exp": "Hypothalamic CRH triggers pituitary ACTH release, which stimulates cortisol from the adrenal cortex."}, {"id": "PMQ-016", "cat": "Developmental Psychology", "diff": "Beginner", "q": "In Piaget's theory, understanding that quantity remains unchanged despite shape alterations is called:", "opts": ["Object permanence", "Conservation", "Egocentrism", "Animism"], "ans": 1, "exp": "Conservation emerges in the concrete operational stage (~7-11 years) via decentration and reversibility."}, {"id": "PMQ-017", "cat": "Developmental Psychology", "diff": "Intermediate", "q": "Vygotsky's Zone of Proximal Development (ZPD) refers to:", "opts": ["Age-normed biological milestones", "The gap between independent performance and assisted potential", "Innate linguistic grammar modules", "Peer-conformity pressures in adolescence"], "ans": 1, "exp": "ZPD defines what a learner can do with scaffolding from a more knowledgeable partner."}, {"id": "PMQ-018", "cat": "Developmental Psychology", "diff": "Intermediate", "q": "In Ainsworth's Strange Situation, an infant who avoids the caregiver upon reunion and shows little distress at separation exhibits:", "opts": ["Secure attachment", "Insecure-avoidant attachment", "Insecure-resistant/ambivalent attachment", "Disorganized attachment"], "ans": 1, "exp": "Avoidant infants minimize overt attachment bids and ignore or turn away from the caregiver on reunion."}, {"id": "PMQ-019", "cat": "Developmental Psychology", "diff": "Advanced", "q": "In James Marcia's identity statuses, high exploration paired with no firm commitment yet is termed:", "opts": ["Identity diffusion", "Identity foreclosure", "Identity moratorium", "Identity achievement"], "ans": 2, "exp": "Moratorium reflects active questioning and exploration prior to settling on commitments."}, {"id": "PMQ-020", "cat": "Developmental Psychology", "diff": "Advanced", "q": "The principle that a single early risk factor can lead to diverse developmental outcomes is called:", "opts": ["Equifinality", "Multifinality", "Canalization", "Epigenesis"], "ans": 1, "exp": "Multifinality means one starting point branches into varied outcomes depending on moderators."}, {"id": "PMQ-021", "cat": "Social Psychology", "diff": "Beginner", "q": "Overestimating dispositional factors while underestimating situational constraints when explaining others' behavior is:", "opts": ["Actor-observer bias", "Fundamental attribution error", "Self-serving bias", "False consensus effect"], "ans": 1, "exp": "Ross's fundamental attribution error (correspondence bias) favors personality over situation."}, {"id": "PMQ-022", "cat": "Social Psychology", "diff": "Intermediate", "q": "In Festinger and Carlsmith's $1 vs $20 study, participants paid $1 rated the boring task more enjoyable because of:", "opts": ["Positive reinforcement", "Insufficient justification / cognitive dissonance", "Social loafing", "Informational conformity"], "ans": 1, "exp": "With $1 offering insufficient external justification, participants reduced dissonance by shifting their attitude."}, {"id": "PMQ-023", "cat": "Social Psychology", "diff": "Intermediate", "q": "In the Elaboration Likelihood Model (Petty & Cacioppo), persuasion via argument quality operates through the:", "opts": ["Peripheral route", "Central route", "Heuristic route", "Normative route"], "ans": 1, "exp": "Central-route processing requires motivation and ability to scrutinize argument strength."}, {"id": "PMQ-024", "cat": "Social Psychology", "diff": "Advanced", "q": "Muzafer Sherif's Robbers Cave study demonstrated that intergroup hostility was best reduced by:", "opts": ["Mere physical contact", "Superordinate goals requiring cooperation", "Competitive tournaments", "Individual self-esteem training"], "ans": 1, "exp": "Superordinate goals that neither group could achieve alone bridged the divide."}, {"id": "PMQ-025", "cat": "Social Psychology", "diff": "Advanced", "q": "Tajfel and Turner's Social Identity Theory predicts that ingroup favoritism arises even in minimal groups to:", "opts": ["Maximize absolute economic payoff", "Achieve positive distinctiveness", "Reduce cognitive load", "Obey authority"], "ans": 1, "exp": "People favor their ingroup to maintain positive self-esteem via favorable social comparisons."}, {"id": "PMQ-026", "cat": "Personality Psychology", "diff": "Beginner", "q": "Which of the following is NOT one of the Big Five (OCEAN) personality dimensions?", "opts": ["Conscientiousness", "Agreeableness", "Psychoticism", "Neuroticism"], "ans": 2, "exp": "Psychoticism belongs to Eysenck's PEN model, not the Big Five."}, {"id": "PMQ-027", "cat": "Personality Psychology", "diff": "Intermediate", "q": "The HEXACO model adds which sixth major factor to the Big Five taxonomy?", "opts": ["Self-Monitoring", "Honesty-Humility", "Sensation Seeking", "Locus of Control"], "ans": 1, "exp": "Ashton and Lee's HEXACO model incorporates Honesty-Humility (sincerity, fairness, modesty)."}, {"id": "PMQ-028", "cat": "Personality Psychology", "diff": "Intermediate", "q": "Walter Mischel's 1968 critique sparked the person-situation debate by noting typical trait-behavior correlations were around:", "opts": [".05", ".30", ".70", ".90"], "ans": 1, "exp": "Mischel noted single-occasion behavioral correlations rarely exceeded r = .30, prompting interactionism."}, {"id": "PMQ-029", "cat": "Personality Psychology", "diff": "Advanced", "q": "In Bandura's theory, triadic reciprocal determinism links:", "opts": ["Id, ego, and superego", "Person, behavior, and environment", "Traits, states, and situations", "Genes, hormones, and culture"], "ans": 1, "exp": "Personal factors, behavioral patterns, and environmental events mutually influence one another."}, {"id": "PMQ-030", "cat": "Personality Psychology", "diff": "Advanced", "q": "Dan McAdams's three-level framework organizes personality into dispositional traits, characteristic adaptations, and:", "opts": ["Defense mechanisms", "Integrative life stories (narrative identity)", "Somatotypes", "Archetypes"], "ans": 1, "exp": "Level 3 captures internalized, evolving life narratives providing unity and purpose."}, {"id": "PMQ-031", "cat": "Abnormal Psychology", "diff": "Beginner", "q": "A false sensory perception occurring without any external stimulus is a(n):", "opts": ["Illusion", "Delusion", "Hallucination", "Obsession"], "ans": 2, "exp": "Hallucinations occur without external stimulation; illusions misperceive a real stimulus."}, {"id": "PMQ-032", "cat": "Abnormal Psychology", "diff": "Intermediate", "q": "Which model proposes that psychopathology emerges when genetic/biological vulnerability interacts with life stress?", "opts": ["Biomedical model", "Diathesis-stress model", "Moral model", "Behavioral activation model"], "ans": 1, "exp": "Diathesis (predisposition) combines with environmental stressors to cross threshold."}, {"id": "PMQ-033", "cat": "Abnormal Psychology", "diff": "Intermediate", "q": "A distinct period of abnormally elevated or irritable mood lasting >= 7 days with severe impairment defines:", "opts": ["Hypomania", "Mania", "Cyclothymia", "Dysthymia"], "ans": 1, "exp": "Mania (>=7 days or hospitalization/psychosis) distinguishes Bipolar I from Bipolar II."}, {"id": "PMQ-034", "cat": "Abnormal Psychology", "diff": "Advanced", "q": "Which hierarchical dimensional taxonomy empirically reorganizes psychopathology from symptoms up to spectra?", "opts": ["DSM-I", "HiTOP", "ICD-9", "MMPI-1"], "ans": 1, "exp": "The Hierarchical Taxonomy of Psychopathology (HiTOP) models dimensional spectra over categorical silos."}, {"id": "PMQ-035", "cat": "Abnormal Psychology", "diff": "Advanced", "q": "In NIMH's RDoC framework, disorders are studied across units of analysis (genes to self-report) within:", "opts": ["Categorical DSM chapters", "Transdiagnostic functional domains", "Psychoanalytic stages", "Legal competency tiers"], "ans": 1, "exp": "RDoC maps transdiagnostic constructs like Negative Valence, Positive Valence, and Cognitive Systems."}, {"id": "PMQ-036", "cat": "Clinical Psychology", "diff": "Beginner", "q": "According to Bordin (1979), the therapeutic alliance consists of bond, agreement on goals, and:", "opts": ["Transference", "Agreement on tasks", "Diagnostic accuracy", "Medication adherence"], "ans": 1, "exp": "Bordin defined the working alliance via emotional bond, shared goals, and agreed-upon tasks."}, {"id": "PMQ-037", "cat": "Clinical Psychology", "diff": "Intermediate", "q": "Which therapy uses Exposure and Response Prevention (ERP) as its first-line behavioral intervention?", "opts": ["Obsessive-Compulsive Disorder", "Bipolar I Mania", "Schizoid Personality Disorder", "Narcolepsy"], "ans": 0, "exp": "ERP blocks compulsive neutralizing rituals during anxiety-provoking exposure in OCD."}, {"id": "PMQ-038", "cat": "Clinical Psychology", "diff": "Intermediate", "q": "In Dialectical Behavior Therapy (DBT), the core dialectic balances:", "opts": ["Medication and hypnosis", "Acceptance/validation and behavioral change", "Free association and dream work", "Punishment and reward"], "ans": 1, "exp": "DBT pairs radical validation with active skills training to reduce dysregulation."}, {"id": "PMQ-039", "cat": "Clinical Psychology", "diff": "Advanced", "q": "Craske's inhibitory learning model of exposure emphasizes:", "opts": ["Complete within-session fear habituation", "Expectancy violation and deepened extinction", "Avoiding all safety cues permanently before session 1", "Relaxation paired with hierarchy"], "ans": 1, "exp": "Maximizing mismatch between feared expectations and actual outcomes strengthens inhibitory learning."}, {"id": "PMQ-040", "cat": "Clinical Psychology", "diff": "Advanced", "q": "Jacobson and Truax's Reliable Change Index (RCI) determines whether:", "opts": ["A patient's score change exceeds measurement error", "A therapist has high empathy", "An RCT is double-blind", "A drug is cost-effective"], "ans": 0, "exp": "RCI divides pre-post change by the standard error of difference to verify true change."}, {"id": "PMQ-041", "cat": "Educational Psychology", "diff": "Beginner", "q": "In Cognitive Load Theory (Sweller), mental effort caused by poorly designed instructions is called:", "opts": ["Intrinsic load", "Extraneous load", "Germane load", "Working span"], "ans": 1, "exp": "Extraneous load stems from suboptimal presentation; reducing it frees capacity for germane schema building."}, {"id": "PMQ-042", "cat": "Educational Psychology", "diff": "Intermediate", "q": "Actively recalling studied material strengthens long-term retention more than rereading; this is the:", "opts": ["Zeigarnik effect", "Testing (retrieval practice) effect", "Overjustification effect", "Pygmalion effect"], "ans": 1, "exp": "Roediger and Karpicke showed retrieval practice produces superior delayed retention."}, {"id": "PMQ-043", "cat": "Educational Psychology", "diff": "Intermediate", "q": "In Self-Determination Theory, which three basic needs sustain autonomous student motivation?", "opts": ["Power, achievement, affiliation", "Autonomy, competence, relatedness", "Grades, praise, competition", "Curiosity, grit, IQ"], "ans": 1, "exp": "Satisfying autonomy, competence, and relatedness fosters intrinsic and identified motivation."}, {"id": "PMQ-044", "cat": "Educational Psychology", "diff": "Advanced", "q": "The expertise reversal effect occurs when:", "opts": ["Novices outperform experts on transfer tasks", "Instructional scaffolds that help novices hinder experienced learners", "Spaced practice fails in adults", "Teachers forget foundational content"], "ans": 1, "exp": "Redundant guidance creates extraneous load for experts who already possess schemas."}, {"id": "PMQ-045", "cat": "Educational Psychology", "diff": "Advanced", "q": "Response to Intervention (RTI) / MTSS organizes school support into:", "opts": ["Three progressive tiers (universal, targeted, intensive)", "IQ-based tracking streams", "Zero-tolerance discipline levels", "Annual standardized percentiles only"], "ans": 0, "exp": "MTSS provides Tier 1 universal instruction, Tier 2 targeted small-group, and Tier 3 intensive care."}, {"id": "PMQ-046", "cat": "Experimental Psychology", "diff": "Beginner", "q": "Random assignment in an experiment primarily controls for:", "opts": ["External validity", "Pre-existing group differences (selection confounds)", "Demand characteristics", "Measurement error"], "ans": 1, "exp": "Random assignment probabilistically equates groups on both measured and unmeasured confounders."}, {"id": "PMQ-047", "cat": "Experimental Psychology", "diff": "Intermediate", "q": "In Signal Detection Theory, reporting a stimulus is present when only noise occurred is a:", "opts": ["Hit", "Miss", "False alarm", "Correct rejection"], "ans": 2, "exp": "Saying 'yes' on a noise-only trial is a false alarm."}, {"id": "PMQ-048", "cat": "Experimental Psychology", "diff": "Intermediate", "q": "Which counterbalancing scheme ensures every condition precedes and follows every other condition equally often?", "opts": ["Simple randomization", "Balanced Latin square", "Matched pairs", "ABAB reversal"], "ans": 1, "exp": "A balanced Latin square controls both ordinal position and immediate carryover."}, {"id": "PMQ-049", "cat": "Experimental Psychology", "diff": "Advanced", "q": "Donders's subtraction method estimates the duration of a mental stage by:", "opts": ["Dividing reaction time by accuracy", "Subtracting simple RT from choice/discrimination RT", "Averaging galvanic skin responses", "Correlating trial numbers with errors"], "ans": 1, "exp": "Mental chronometry isolates processing stages assuming pure insertion."}, {"id": "PMQ-050", "cat": "Experimental Psychology", "diff": "Advanced", "q": "In a 2x2 factorial design, a disordinal (crossover) interaction means:", "opts": ["Lines are parallel", "The direction of one IV's effect reverses across levels of the other IV", "Only main effects are significant", "Sample sizes are unequal"], "ans": 1, "exp": "Crossover interactions reverse rank ordering, qualifying main-effect interpretations."}, {"id": "PMQ-051", "cat": "Research Methodology", "diff": "Beginner", "q": "Karl Popper proposed that scientific theories are distinguished from pseudoscience by:", "opts": ["Consensus popularity", "Falsifiability", "Statistical significance", "Inductive certainty"], "ans": 1, "exp": "A scientific claim must make risky predictions capable of empirical refutation."}, {"id": "PMQ-052", "cat": "Research Methodology", "diff": "Intermediate", "q": "In Campbell and Stanley's validity framework, maturation and history are threats to:", "opts": ["Internal validity", "External validity", "Construct validity", "Face validity"], "ans": 0, "exp": "History and maturation offer rival explanations for pre-post change inside a study."}, {"id": "PMQ-053", "cat": "Research Methodology", "diff": "Intermediate", "q": "Snowball sampling is most appropriate when studying:", "opts": ["Nationally representative voters", "Hidden or hard-to-reach populations", "Randomized clinical trial arms", "Census-stratified cohorts"], "ans": 1, "exp": "Chain-referral sampling accesses stigmatized or unlisted networks when frames do not exist."}, {"id": "PMQ-054", "cat": "Research Methodology", "diff": "Advanced", "q": "Presenting an exploratory post-hoc finding as if it had been hypothesized a priori is called:", "opts": ["P-hacking", "HARKing", "Blinding", "Pre-registration"], "ans": 1, "exp": "Hypothesizing After the Results are Known (HARKing) inflates apparent confirmatory support."}, {"id": "PMQ-055", "cat": "Research Methodology", "diff": "Advanced", "q": "In a Registered Report, peer review and in-principle acceptance occur:", "opts": ["After data collection and final discussion", "Before data collection, based on Stage 1 intro and methods", "Only during meta-analysis", "Post-publication"], "ans": 1, "exp": "Stage 1 review locks in the protocol before results are known, eliminating publication bias."}, {"id": "PMQ-056", "cat": "Psychological Statistics", "diff": "Beginner", "q": "Which scale of measurement has equal intervals AND a true absolute zero?", "opts": ["Nominal", "Ordinal", "Interval", "Ratio"], "ans": 3, "exp": "Ratio scales (e.g., reaction time in ms) allow meaningful ratios due to a true zero."}, {"id": "PMQ-057", "cat": "Psychological Statistics", "diff": "Intermediate", "q": "Why does Welch's t-test often outperform Student's independent t-test as a default?", "opts": ["It requires no normality assumption at all", "It remains valid when group variances and sample sizes are unequal", "It always yields smaller p-values", "It handles paired data"], "ans": 1, "exp": "Welch's t-test adjusts degrees of freedom without assuming equal population variances."}, {"id": "PMQ-058", "cat": "Psychological Statistics", "diff": "Intermediate", "q": "In a one-way repeated-measures ANOVA, Mauchly's test checks the assumption of:", "opts": ["Homoscedasticity", "Sphericity", "Multicollinearity", "Linearity"], "ans": 1, "exp": "Sphericity requires equal variances of all pairwise condition difference scores."}, {"id": "PMQ-059", "cat": "Psychological Statistics", "diff": "Advanced", "q": "In modern mediation analysis, why is bootstrapping preferred over the Sobel test?", "opts": ["Sobel assumes normality of the product term ab, which is typically skewed", "Bootstrapping requires smaller N than 10", "Sobel cannot run in regression", "Bootstrapping proves temporal causality"], "ans": 0, "exp": "The sampling distribution of ab is asymmetric; bootstrapping builds empirical confidence intervals."}, {"id": "PMQ-060", "cat": "Psychological Statistics", "diff": "Advanced", "q": "Controlling for a common effect (collider) of two variables in a DAG:", "opts": ["Removes confounding bias", "Induces spurious collider bias", "Increases statistical power", "Guarantees MAR missingness"], "ans": 1, "exp": "Conditioning on a collider opens a non-causal backdoor path between its parents."}, {"id": "PMQ-061", "cat": "Learning & Behavioural Psychology", "diff": "Beginner", "q": "Removing an aversive stimulus immediately after a behavior, thereby strengthening it, is:", "opts": ["Positive punishment", "Negative punishment", "Negative reinforcement", "Extinction"], "ans": 2, "exp": "Negative reinforcement increases future response rate by terminating/avoiding an aversive event."}, {"id": "PMQ-062", "cat": "Learning & Behavioural Psychology", "diff": "Intermediate", "q": "Which schedule of reinforcement produces a characteristic post-reinforcement pause followed by steady responding?", "opts": ["Variable Ratio", "Fixed Ratio", "Variable Interval", "Continuous"], "ans": 1, "exp": "Fixed Ratio (FR) schedules show a break-and-run pattern with a pause after each reinforcer."}, {"id": "PMQ-063", "cat": "Learning & Behavioural Psychology", "diff": "Intermediate", "q": "Kamin's blocking effect demonstrates that conditioning requires:", "opts": ["Mere temporal contiguity", "Prediction error / surprise rather than contiguity alone", "Genetic preparedness", "Operant shaping"], "ans": 1, "exp": "When an existing CS already predicts the US, a newly added redundant cue fails to condition."}, {"id": "PMQ-064", "cat": "Learning & Behavioural Psychology", "diff": "Advanced", "q": "In Behavioral Momentum Theory, resistance to change is governed primarily by:", "opts": ["Baseline response rate", "The Pavlovian stimulus-reinforcer contingency", "Response topography", "Delay discounting"], "ans": 1, "exp": "Nevin showed higher reinforcer rates in a context increase behavioral mass (resistance to disruption)."}, {"id": "PMQ-065", "cat": "Learning & Behavioural Psychology", "diff": "Advanced", "q": "In Relational Frame Theory (RFT), deriving A=C from trained A=B and B=C exemplifies:", "opts": ["Mutual entailment", "Combinatorial entailment", "Autoclitic framing", "Resurgence"], "ans": 1, "exp": "Combinatorial entailment integrates two or more trained relations into a novel derived relation."}, {"id": "PMQ-066", "cat": "Industrial & Organizational Psychology", "diff": "Beginner", "q": "Discretionary, extra-role helping behaviors that support organizational effectiveness are termed:", "opts": ["Task performance", "Organizational Citizenship Behavior (OCB)", "Counterproductive work behavior", "Presenteeism"], "ans": 1, "exp": "Organ's OCB captures altruistic, conscientious actions beyond formal job descriptions."}, {"id": "PMQ-067", "cat": "Industrial & Organizational Psychology", "diff": "Intermediate", "q": "Under US Uniform Guidelines, adverse impact is initially flagged when a minority group's selection rate is below what fraction of the highest group?", "opts": ["One-half (50%)", "Four-fifths (80%)", "Two-thirds (67%)", "Ninety percent"], "ans": 1, "exp": "The 4/5ths (80%) rule serves as a practical threshold for adverse impact screening."}, {"id": "PMQ-068", "cat": "Industrial & Organizational Psychology", "diff": "Intermediate", "q": "In Hackman and Oldham's Job Characteristics Model, which three dimensions foster experienced meaningfulness?", "opts": ["Autonomy, feedback, pay", "Skill variety, task identity, task significance", "Role clarity, safety, status", "LMX, tenure, span"], "ans": 1, "exp": "Skill variety, task identity, and task significance jointly drive meaningfulness of work."}, {"id": "PMQ-069", "cat": "Industrial & Organizational Psychology", "diff": "Advanced", "q": "Edmondson's team psychological safety refers to:", "opts": ["Physical ergonomics", "Shared belief that the team is safe for interpersonal risk-taking and error reporting", "Job security against layoffs", "Absence of task conflict"], "ans": 1, "exp": "Psychological safety enables speaking up with ideas, questions, and mistakes without fear of humiliation."}, {"id": "PMQ-070", "cat": "Industrial & Organizational Psychology", "diff": "Advanced", "q": "In the Job Demands-Resources (JD-R) model, chronic high demands paired with low resources primarily trigger:", "opts": ["Work engagement", "The health-impairment / burnout pathway", "Procedural justice", "Job crafting"], "ans": 1, "exp": "Excessive demands deplete energy and drive exhaustion/burnout when resources are scarce."}, {"id": "PMQ-071", "cat": "Health Psychology", "diff": "Beginner", "q": "George Engel's 1977 Biopsychosocial Model argues that health and illness reflect interactions among:", "opts": ["Diet, sleep, and exercise only", "Biological, psychological, and social factors", "Genes and pathogens only", "Personality types A, B, and D"], "ans": 1, "exp": "Engel integrated cellular, psychological, and social-environmental systems in medicine."}, {"id": "PMQ-072", "cat": "Health Psychology", "diff": "Intermediate", "q": "In Lazarus and Folkman's Transactional Model, evaluating whether a stressor is a harm, threat, or challenge is:", "opts": ["Primary appraisal", "Secondary appraisal", "Allostatic load", "Problem-focused coping"], "ans": 0, "exp": "Primary appraisal evaluates the stakes of an event; secondary appraisal evaluates coping resources."}, {"id": "PMQ-073", "cat": "Health Psychology", "diff": "Intermediate", "q": "Which behavioral intervention is the first-line recommended treatment for chronic insomnia?", "opts": ["Sleep hygiene handout alone", "CBT for Insomnia (CBT-I)", "Long-term benzodiazepines", "Progressive muscle relaxation alone"], "ans": 1, "exp": "CBT-I (sleep restriction, stimulus control, cognitive therapy) outperforms sleep hygiene alone."}, {"id": "PMQ-074", "cat": "Health Psychology", "diff": "Advanced", "q": "In Vlaeyen and Linton's Fear-Avoidance Model of chronic pain, pain catastrophizing leads to:", "opts": ["Rapid recovery", "Pain-related fear, avoidance, disuse, and disability", "Endogenous opioid surges", "Reduced central sensitization"], "ans": 1, "exp": "Catastrophic appraisal fuels fear of movement, deconditioning, and persistent disability."}, {"id": "PMQ-075", "cat": "Health Psychology", "diff": "Advanced", "q": "Ader and Cohen's classic saccharin-cyclophosphamide experiment founded which field?", "opts": ["Behavioral genetics", "Psychoneuroimmunology (PNI)", "Epidemiology", "Psycho-oncology"], "ans": 1, "exp": "They proved immune suppression could be classically conditioned, linking CNS and immune function."}, {"id": "PMQ-076", "cat": "Positive Psychology", "diff": "Beginner", "q": "Corey Keyes's Two-Continua Model demonstrates that:", "opts": ["Absence of mental illness guarantees flourishing", "Mental health (flourishing/languishing) and mental illness are distinct, correlated continua", "Happiness equals high arousal excitement", "Traits cannot change"], "ans": 1, "exp": "A person can be free of disorder yet languishing, or manage symptoms while flourishing."}, {"id": "PMQ-077", "cat": "Positive Psychology", "diff": "Intermediate", "q": "Fredrickson's Broaden-and-Build Theory posits that positive emotions:", "opts": ["Narrow attention to fight-or-flight", "Broaden thought-action repertoires and build durable resources", "Eliminate all negative emotions", "Prevent flow states"], "ans": 1, "exp": "Positive emotions expand momentary cognition/creativity, building lasting social and cognitive assets."}, {"id": "PMQ-078", "cat": "Positive Psychology", "diff": "Intermediate", "q": "In Csikszentmihalyi's flow model, optimal flow occurs when:", "opts": ["Skill is high and challenge is low", "Both perceived challenge and personal skill are high and balanced", "Extrinsic rewards are maximized", "Attention is divided"], "ans": 1, "exp": "High challenge matched with high skill produces deep absorption (flow)."}, {"id": "PMQ-079", "cat": "Positive Psychology", "diff": "Advanced", "q": "Gabriele Oettingen's WOOP (Mental Contrasting) outperforms pure positive fantasizing because:", "opts": ["Fantasizing alone lowers systolic BP and effort unless paired with obstacle planning", "It suppresses negative thoughts", "It relies on extrinsic rewards", "It eliminates goal commitment"], "ans": 0, "exp": "Contrasting desired futures against real obstacles energizes action and if-then plans."}, {"id": "PMQ-080", "cat": "Positive Psychology", "diff": "Advanced", "q": "Second Wave Positive Psychology (PP 2.0) emphasizes:", "opts": ["Eliminating all negative affect", "Dialectical integration of suffering, meaning, and flourishing", "Focusing solely on hedonic pleasure", "Excluding cultural context"], "ans": 1, "exp": "PP 2.0 (Paul Wong) recognizes mature well-being grows through navigating adversity and shadow."}, {"id": "PMQ-081", "cat": "Counseling Psychology", "diff": "Beginner", "q": "Which of Carl Rogers's core conditions refers to therapist genuineness and transparency?", "opts": ["Unconditional positive regard", "Congruence", "Empathic reflection", "Immediacy"], "ans": 1, "exp": "Congruence means the therapist is authentic and integrated within the relationship."}, {"id": "PMQ-082", "cat": "Counseling Psychology", "diff": "Intermediate", "q": "In Motivational Interviewing, OARS stands for:", "opts": ["Observe, Assess, Refer, Summarize", "Open questions, Affirmations, Reflections, Summaries", "Objective, Action, Review, Support", "Outcome, Alliance, Rapport, Structure"], "ans": 1, "exp": "OARS represents the four foundational microskills of Motivational Interviewing."}, {"id": "PMQ-083", "cat": "Counseling Psychology", "diff": "Intermediate", "q": "In Solution-Focused Brief Therapy, asking 'If a miracle happened overnight and your problem vanished...' is used to:", "opts": ["Uncover childhood trauma", "Co-construct concrete, observable preferred-future goals", "Diagnose personality disorders", "Challenge irrational beliefs"], "ans": 1, "exp": "The Miracle Question shifts focus from problem-talk to observable behavioral solutions."}, {"id": "PMQ-084", "cat": "Counseling Psychology", "diff": "Advanced", "q": "Safran and Muran categorize therapeutic alliance ruptures into:", "opts": ["Acute and chronic", "Withdrawal ruptures and confrontation ruptures", "Cognitive and somatic", "Transferential and real"], "ans": 1, "exp": "Clients either pull away/appease (withdrawal) or express anger/dissatisfaction (confrontation)."}, {"id": "PMQ-085", "cat": "Counseling Psychology", "diff": "Advanced", "q": "In Bernard's Discrimination Model of supervision, the three supervisor roles are:", "opts": ["Director, evaluator, friend", "Teacher, counselor, consultant", "Expert, peer, gatekeeper", "Coach, therapist, researcher"], "ans": 1, "exp": "Supervisors shift across teacher, counselor, and consultant roles depending on trainee focus."}, {"id": "PMQ-086", "cat": "Community Psychology", "diff": "Beginner", "q": "Which 1965 conference is recognized as the formal birthplace of US Community Psychology?", "opts": ["Boulder Conference", "Swampscott Conference", "Vail Conference", "Old Saybrook Conference"], "ans": 1, "exp": "The 1965 Swampscott Conference coined 'community psychology' and shifted focus toward prevention and systems."}, {"id": "PMQ-087", "cat": "Community Psychology", "diff": "Intermediate", "q": "Watzlawick's distinction between first-order and second-order change means second-order change:", "opts": ["Fixes symptoms inside an unchanged system", "Transforms the underlying rules, power, and structure of the system itself", "Costs less money", "Targets only individuals"], "ans": 1, "exp": "Second-order change alters systemic structures rather than merely offering individual relief."}, {"id": "PMQ-088", "cat": "Community Psychology", "diff": "Intermediate", "q": "In McMillan and Chavis's model, Psychological Sense of Community comprises membership, influence, shared emotional connection, and:", "opts": ["Social capital", "Integration and fulfillment of needs", "Collective efficacy", "Empowerment"], "ans": 1, "exp": "Those four dimensions define PSOC."}, {"id": "PMQ-089", "cat": "Community Psychology", "diff": "Advanced", "q": "In Arnstein's Ladder of Citizen Participation, informing and consultation without shared power represent:", "opts": ["Citizen control", "Tokenism", "Delegated power", "Partnership"], "ans": 1, "exp": "Arnstein classified informing, consultation, and placation as degrees of tokenism."}, {"id": "PMQ-090", "cat": "Community Psychology", "diff": "Advanced", "q": "Ignacio Martin-Baro's Liberation Psychology emphasizes:", "opts": ["Value-neutral lab isolation", "De-ideologizing reality, conscientization, and solidarity with the oppressed", "Biological psychiatry", "Corporate consulting"], "ans": 1, "exp": "Martin-Baro urged psychology to confront structural oppression and center marginalized perspectives."}, {"id": "PMQ-091", "cat": "Psychometrics & Assessment", "diff": "Beginner", "q": "In Classical Test Theory (X = T + E), the Standard Error of Measurement (SEM) equals:", "opts": ["SD * (1 - r_xx)", "SD * sqrt(1 - r_xx)", "Var(T) / Var(X)", "r_xx / SD"], "ans": 1, "exp": "SEM = SD * sqrt(1 - reliability), quantifying expected error around an observed score."}, {"id": "PMQ-092", "cat": "Psychometrics & Assessment", "diff": "Intermediate", "q": "Why is McDonald's omega generally preferred over Cronbach's alpha for Likert scales?", "opts": ["Omega assumes tau-equivalence", "Omega does not require equal factor loadings (congeneric models)", "Alpha cannot exceed .70", "Omega measures test-retest stability"], "ans": 1, "exp": "Alpha underestimates reliability when factor loadings vary; omega handles congeneric items accurately."}, {"id": "PMQ-093", "cat": "Psychometrics & Assessment", "diff": "Intermediate", "q": "To validly compare latent means across two cultural groups in CFA, you must establish at least:", "opts": ["Configural invariance", "Metric (weak) invariance", "Scalar (strong) invariance", "Face validity"], "ans": 2, "exp": "Scalar invariance (equal loadings AND equal intercepts/thresholds) is required for latent mean comparisons."}, {"id": "PMQ-094", "cat": "Psychometrics & Assessment", "diff": "Advanced", "q": "In a 2PL Item Response Theory model, parameter 'a' represents:", "opts": ["Item difficulty", "Item discrimination (slope at inflection)", "Pseudo-guessing", "Carelessness"], "ans": 1, "exp": "The 'a' parameter determines how sharply an item differentiates test-takers around difficulty 'b'."}, {"id": "PMQ-095", "cat": "Psychometrics & Assessment", "diff": "Advanced", "q": "Uniform Differential Item Functioning (DIF) occurs when:", "opts": ["Groups differ in overall true ability (impact)", "One group has a consistently lower probability of endorsement across all trait levels", "Item discrimination differs across groups", "Test length is too short"], "ans": 1, "exp": "Uniform DIF is a constant shift in item difficulty 'b' favoring one group after matching on theta."}, {"id": "PMQ-096", "cat": "History & Systems of Psychology", "diff": "Beginner", "q": "Which pioneer invented the paired-associates learning method and became the first female APA president in 1905?", "opts": ["Margaret Floy Washburn", "Mary Whiton Calkins", "Leta Hollingworth", "Christine Ladd-Franklin"], "ans": 1, "exp": "Mary Whiton Calkins completed Harvard's PhD requirements under William James and led the APA in 1905."}, {"id": "PMQ-097", "cat": "History & Systems of Psychology", "diff": "Intermediate", "q": "John Dewey's 1896 'Reflex Arc Concept' paper critiqued:", "opts": ["Psychoanalytic dream work", "Artificial reduction of behavior into isolated S-R elements", "Mental testing", "Evolutionary theory"], "ans": 1, "exp": "Dewey argued perception, processing, and action form a continuous adaptive coordination."}, {"id": "PMQ-098", "cat": "History & Systems of Psychology", "diff": "Intermediate", "q": "Kurt Koffka's famous Gestalt motto is most accurately translated as:", "opts": ["The whole is greater than the sum of its parts", "The whole is other than (different from) the sum of the parts", "Parts determine the whole", "Behavior is strictly S-R"], "ans": 1, "exp": "Koffka emphasized qualitative novelty ('other than'), not mere quantitative addition."}, {"id": "PMQ-099", "cat": "History & Systems of Psychology", "diff": "Advanced", "q": "Which 1959 critique by Noam Chomsky accelerated the Cognitive Revolution against radical behaviorism?", "opts": ["Critique of Pavlov's reflexes", "Review of B.F. Skinner's Verbal Behavior", "Analysis of Tolman's maps", "Critique of Hull's postulates"], "ans": 1, "exp": "Chomsky argued stimulus-response reinforcement could not explain generative human grammar."}, {"id": "PMQ-100", "cat": "History & Systems of Psychology", "diff": "Advanced", "q": "Who was the first African American to earn a PhD in psychology (1920, Clark University) and chaired Howard's department?", "opts": ["Kenneth Clark", "Francis Cecil Sumner", "Robert Guthrie", "Inez Beverly Prosser"], "ans": 1, "exp": "Francis Cecil Sumner earned his PhD under G. Stanley Hall in 1920 and trained a generation of Black psychologists."}];
-    function getStudioMcqs() {
-      const list = read(SK.MCQS, null);
-      if (Array.isArray(list) && list.length) return list;
-      write(SK.MCQS, DEFAULT_STUDIO_MCQS);
-      return DEFAULT_STUDIO_MCQS;
-    }
-    let editMcqIdx = -1;
-    function saveStudioMcq() {
-      const q = document.getElementById('mcq-q').value.trim();
-      const cat = document.getElementById('mcq-cat').value;
-      const diff = document.getElementById('mcq-diff').value;
-      const opts = [0,1,2,3].map(i => document.getElementById('mcq-o' + i).value.trim());
-      const ans = Number(document.getElementById('mcq-ans').value);
-      const exp = document.getElementById('mcq-exp').value.trim();
-      if (!q || opts.some(o => !o)) return toast('Enter question and all 4 options.');
-      const list = getStudioMcqs();
-      const entry = { id: editMcqIdx >= 0 ? list[editMcqIdx].id : ('PMQ-' + Date.now()), cat, diff, q, opts, ans, exp };
-      if (editMcqIdx >= 0) list[editMcqIdx] = entry;
-      else list.unshift(entry);
-      write(SK.MCQS, list);
-      editMcqIdx = -1;
-      toast('Premium MCQ saved (' + list.length + ' total).');
-      render();
-    }
-    function deleteStudioMcq(idx) {
-      const list = getStudioMcqs();
-      list.splice(idx, 1);
-      write(SK.MCQS, list);
-      toast('Deleted MCQ.');
-      render();
-    }
-    function importStudioMcqsJson() {
-      try {
-        const arr = JSON.parse(document.getElementById('mcq-import-json').value);
-        if (!Array.isArray(arr)) throw new Error('Must be JSON array');
-        write(SK.MCQS, arr);
-        toast('Imported ' + arr.length + ' Premium MCQs.');
-        render();
-      } catch (e) {
-        toast('Invalid JSON: ' + e.message);
-      }
-    }
 
     const CATEGORIES = [
       'General Psychology', 'Cognitive Psychology', 'Biological Psychology', 'Developmental Psychology',
       'Social Psychology', 'Personality Psychology', 'Abnormal Psychology', 'Clinical Psychology',
       'Educational Psychology', 'Experimental Psychology', 'Research Methodology', 'Psychological Statistics',
-      'Learning & Behavioural Psychology', 'Industrial & Organizational Psychology', 'Health Psychology',
+      'Learning and Behavioural Psychology', 'Industrial and Organizational Psychology', 'Health Psychology',
       'Positive Psychology', 'Counseling Psychology', 'Community Psychology',
-      'Psychometrics & Assessment', 'History & Systems of Psychology'
+      'Psychometrics and Psychological Assessment', 'History and Systems of Psychology'
     ];
-
-    function computePartId(categoryName, unitLabel) {
-      const cIdx = Math.max(0, CATEGORIES.indexOf(categoryName));
-      const catId = 'cat_' + String(cIdx + 1).padStart(2, '0');
-      const m = String(unitLabel || '').match(/(\d+)\D+(\d+)/);
-      const uNum = m ? Math.max(1, Number(m[1])) : 1;
-      const pNum = m ? Math.max(1, Number(m[2])) : 1;
-      return `${catId}_u${String(uNum).padStart(2, '0')}_p${String(pNum).padStart(2, '0')}`;
-    }
 
     const DEFAULT_APPS = [
       { id: 'app_main', name: 'Psycholexicon', pkg: 'com.psycholexicon.bot', version: '2.4.0', repo: 'Rains746/psycholexicon_andr', branch: 'main', status: 'Active' },
@@ -280,30 +145,8 @@
     let curTab = 'apps';
     let editArticleId = null;
 
-    const __MEM_STORE = {};
-    function read(k, fb) {
-      try {
-        const v = localStorage.getItem(k);
-        if (v !== null) return JSON.parse(v);
-      } catch (_) {}
-      if (Object.prototype.hasOwnProperty.call(__MEM_STORE, k)) return __MEM_STORE[k];
-      try {
-        if (window.name && window.name.startsWith('PLS:')) {
-          const bag = JSON.parse(window.name.slice(4));
-          if (bag && Object.prototype.hasOwnProperty.call(bag, k)) return bag[k];
-        }
-      } catch (_) {}
-      return fb;
-    }
-    function write(k, v) {
-      __MEM_STORE[k] = v;
-      try { localStorage.setItem(k, JSON.stringify(v)); return; } catch (_) {}
-      try {
-        const bag = (window.name && window.name.startsWith('PLS:')) ? JSON.parse(window.name.slice(4)) : {};
-        bag[k] = v;
-        window.name = 'PLS:' + JSON.stringify(bag);
-      } catch (_) {}
-    }
+    function read(k, fb) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fb; } catch (_) { return fb; } }
+    function write(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} }
     function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
     function toast(msg) {
       document.querySelectorAll('.toast').forEach(e => e.remove());
@@ -445,11 +288,7 @@
             <div>
               <div class="row" style="margin-bottom:0.35rem">
                 <label class="lbl">Article Content (Academic Prose / HTML)</label>
-                <div style="display:flex;gap:0.35rem;flex-wrap:wrap">
-                  <button class="btn sm" onclick="openJsonPasteModal()">📋 Paste Lesson JSON</button>
-                  <label class="btn sm">📂 Import JSON <input type="file" accept=".json,application/json,text/plain,*/*" style="display:none" onchange="importBundle(event)" /></label>
-                  <button class="btn sm" onclick="generateArticleAi()">✨ Draft with Groq AI</button>
-                </div>
+                <button class="btn sm" onclick="generateArticleAi()">✨ Draft with Groq AI</button>
               </div>
               <textarea id="art-body" class="ta" placeholder="Write structured textbook content, definitions, researcher profiles, and examples...">${esc(editing?.body || '')}</textarea>
             </div>
@@ -522,129 +361,25 @@
             </div>
           </div>
         `;
-      } else if (curTab === 'announcements') {
-        const list = getStudioAnnouncements();
-        const editing = editAnnIdx >= 0 ? list[editAnnIdx] : null;
-        const today = new Date().toISOString().slice(0, 10);
-        m.innerHTML = `
-          <div class="card">
-            <div class="title">${editing ? 'Edit Announcement' : 'Post New Announcement'} (${list.length} Active)</div>
-            <div class="sub">Edit announcements anytime here, then push or download <code>remote_content.json</code> in Publish / Sync to update the Psycholexicon app live.</div>
-            <div class="row">
-              <select id="ann-tag" class="inp" style="width:150px">${['New','Update','Study','Exam','Urgent'].map(t => `<option value="${t}" ${editing && editing.tag === t ? 'selected' : ''}>${t}</option>`).join('')}</select>
-              <input id="ann-date" type="date" class="inp" style="width:170px" value="${esc(editing ? editing.date : today)}" />
-            </div>
-            <div><label class="lbl">Headline</label><input id="ann-title" class="inp" placeholder="e.g. Weekend Mock Test & New Syllabus Notes Live" value="${esc(editing ? editing.title : '')}" /></div>
-            <div><label class="lbl">Message Body</label><textarea id="ann-body" class="inp" placeholder="Write announcement details for students...">${esc(editing ? editing.body : '')}</textarea></div>
-            <div class="row" style="gap:0.45rem;flex-wrap:wrap">
-              <button class="btn primary" onclick="saveStudioAnnouncement()">${editing ? 'Update Announcement' : 'Add Announcement'}</button>
-              ${editing ? '<button class="btn" onclick="editAnnIdx=-1;render()">Cancel Edit</button>' : ''}
-              <button class="btn" onclick="resetStudioAnnouncements()">Restore Defaults</button>
-            </div>
-          </div>
-          <div class="card">
-            <div class="title">Live Announcements List (${list.length})</div>
-            ${list.length ? list.map((a, idx) => `
-              <div class="item">
-                <div class="row">
-                  <div>
-                    <span class="pill ok">${esc(a.tag || 'Update')}</span>
-                    <strong>${esc(a.title)}</strong>
-                    <div class="meta">${esc(a.date || '')}</div>
-                  </div>
-                  <div class="row" style="gap:0.35rem;flex-wrap:wrap">
-                    <button class="btn" onclick="moveStudioAnnouncement(${idx}, -1)">Up</button>
-                    <button class="btn" onclick="moveStudioAnnouncement(${idx}, 1)">Down</button>
-                    <button class="btn" onclick="editAnnIdx=${idx};render()">Edit</button>
-                    <button class="btn danger" onclick="deleteStudioAnnouncement(${idx})">Delete</button>
-                  </div>
-                </div>
-                <div class="sub" style="margin:0.35rem 0 0">${esc(a.body)}</div>
-              </div>
-            `).join('') : '<div class="sub">No active announcements. Add one above or restore defaults.</div>'}
-          </div>
-        `;
-      } else if (curTab === 'mcqs') {
-        const list = getStudioMcqs();
-        const editing = editMcqIdx >= 0 ? list[editMcqIdx] : null;
-        m.innerHTML = `
-          <div class="card">
-            <div class="title">${editing ? 'Edit Premium MCQ' : 'Add Premium MCQ'} (${list.length} Total)</div>
-            <div class="sub">Changes here export into remote_content.json (premiumMcqs) and push live to the main Psycholexicon app.</div>
-            <div class="row">
-              <select id="mcq-cat" class="inp" style="flex:1">${CATEGORIES.map(c => `<option value="${esc(c)}" ${editing && editing.cat === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select>
-              <select id="mcq-diff" class="inp" style="width:150px">${['Beginner','Intermediate','Advanced'].map(d => `<option value="${d}" ${editing && editing.diff === d ? 'selected' : ''}>${d}</option>`).join('')}</select>
-            </div>
-            <div><label class="lbl">Question</label><textarea id="mcq-q" class="inp" rows="2">${esc(editing ? editing.q : '')}</textarea></div>
-            <div class="row">
-              <input id="mcq-o0" class="inp" style="flex:1" placeholder="Option A" value="${esc(editing ? editing.opts[0] : '')}" />
-              <input id="mcq-o1" class="inp" style="flex:1" placeholder="Option B" value="${esc(editing ? editing.opts[1] : '')}" />
-            </div>
-            <div class="row">
-              <input id="mcq-o2" class="inp" style="flex:1" placeholder="Option C" value="${esc(editing ? editing.opts[2] : '')}" />
-              <input id="mcq-o3" class="inp" style="flex:1" placeholder="Option D" value="${esc(editing ? editing.opts[3] : '')}" />
-            </div>
-            <div class="row">
-              <select id="mcq-ans" class="inp" style="width:170px">
-                <option value="0" ${editing && editing.ans === 0 ? 'selected' : ''}>Correct: A</option>
-                <option value="1" ${editing && editing.ans === 1 ? 'selected' : ''}>Correct: B</option>
-                <option value="2" ${editing && editing.ans === 2 ? 'selected' : ''}>Correct: C</option>
-                <option value="3" ${editing && editing.ans === 3 ? 'selected' : ''}>Correct: D</option>
-              </select>
-              <input id="mcq-exp" class="inp" style="flex:1" placeholder="Explanation" value="${esc(editing ? editing.exp : '')}" />
-            </div>
-            <div class="row">
-              <button class="btn primary" onclick="saveStudioMcq()">${editing ? 'Update MCQ' : 'Add MCQ'}</button>
-              ${editing ? `<button class="btn" onclick="editMcqIdx=-1;render()">Cancel</button>` : ''}
-            </div>
-          </div>
-          <div class="card">
-            <div class="title">Bulk JSON Import / Export</div>
-            <textarea id="mcq-import-json" class="inp" rows="3" placeholder="Paste JSON array of MCQs..."></textarea>
-            <div class="row">
-              <button class="btn" onclick="importStudioMcqsJson()">Import JSON Array</button>
-              <button class="btn" onclick="document.getElementById('mcq-import-json').value = JSON.stringify(getStudioMcqs(), null, 2)">Load Current 100+ JSON</button>
-            </div>
-          </div>
-          <div class="card">
-            <div class="title">All Premium MCQs (${list.length})</div>
-            <div style="max-height:360px;overflow:auto;display:grid;gap:0.5rem">
-              ${list.map((item, idx) => `
-                <div style="padding:0.6rem;border:1px solid var(--border);border-radius:8px">
-                  <div style="font-size:0.75rem;color:var(--muted)">#${idx + 1} &bull; ${esc(item.cat)} &bull; ${esc(item.diff)}</div>
-                  <div style="font-weight:600;font-size:0.86rem;margin:0.2rem 0">${esc(item.q)}</div>
-                  <div class="row" style="margin-top:0.35rem">
-                    <button class="btn" onclick="editMcqIdx=${idx};render()">Edit</button>
-                    <button class="btn" onclick="deleteStudioMcq(${idx})">Delete</button>
-                  </div>
-                </div>
-              `).join('')}
-            </div>
-          </div>
-        `;
       } else if (curTab === 'sync') {
         m.innerHTML = `
           <div class="card">
             <div class="title">API &amp; GitHub Direct Push Settings</div>
             <div class="sub">Credentials stay strictly in this browser/device's localStorage and are never exported into public JSON bundles.</div>
-            <div><label class="lbl">OTA GitHub Repository (owner/repo)</label><input id="cfg-ota-repo" type="text" class="inp" placeholder="Rains746/Psycholexicon-OTA" value="${esc(cfg.otaRepo || 'Rains746/Psycholexicon-OTA')}" /></div>
             <div><label class="lbl">Groq API Key (for Article Generation)</label><input id="cfg-groq" type="password" class="inp" placeholder="gsk_..." value="${esc(cfg.groqKey || '')}" /></div>
             <div><label class="lbl">GitHub Personal Access Token (optional, for direct repo push)</label><input id="cfg-gh" type="password" class="inp" placeholder="ghp_..." value="${esc(cfg.ghToken || '')}" /></div>
             <div class="row">
               <button class="btn primary" onclick="saveConfig()">Save Credentials</button>
               <button class="btn ok" onclick="pushToGitHub()">Push Content &amp; Keys to GitHub</button>
             </div>
-            <div class="meta" style="margin-top:0.45rem">Status: Groq Key ${cfg.groqKey ? 'Saved ✓' : 'Not set'} &bull; GitHub Token ${cfg.ghToken ? 'Saved ✓' : 'Not set'} &bull; Repo: ${esc(cfg.otaRepo || 'Rains746/Psycholexicon-OTA')}</div>
           </div>
 
           <div class="card">
             <div class="title">Backup, Restore &amp; App Update Bundle</div>
             <div class="sub">Download a clean JSON update manifest (Apps + Articles + Public Key Registry) or import an existing backup.</div>
-            <div class="row" style="gap:0.45rem;flex-wrap:wrap">
-              <button class="btn primary" onclick="downloadRemoteContentJson()">Download remote_content.json</button>
-              <button class="btn" onclick="exportBundle()">Download Full Studio Backup (.json)</button>
-              <label class="btn">Import JSON File <input type="file" accept=".json,application/json,text/plain,*/*" style="display:none" onchange="importBundle(event)" /></label>
-              <button class="btn" onclick="openJsonPasteModal()">Paste JSON</button>
+            <div class="row">
+              <button class="btn primary" onclick="exportBundle()">Download Update Bundle (.json)</button>
+              <label class="btn">Import JSON <input type="file" accept=".json" style="display:none" onchange="importBundle(event)" /></label>
             </div>
           </div>
         `;
@@ -707,17 +442,11 @@
       const body = document.getElementById('art-body').value.trim();
       if (!title || !body) { toast('Title and article content required'); return; }
       const articles = read(SK.ARTICLES, []);
-      const catVal = document.getElementById('art-cat').value;
-      const unitVal = document.getElementById('art-unit').value.trim();
-      const existingArt = editArticleId ? articles.find(x => x.id === editArticleId) : null;
-      const partId = computePartId(catVal, unitVal);
       const obj = {
-        ...(existingArt || {}),
         id: editArticleId || 'art_' + Date.now(),
-        partId,
         app: document.getElementById('art-app').value,
-        category: catVal,
-        unit: unitVal,
+        category: document.getElementById('art-cat').value,
+        unit: document.getElementById('art-unit').value.trim(),
         tier: document.getElementById('art-tier').value,
         title, body, updatedAt: new Date().toISOString()
       };
@@ -768,14 +497,8 @@
       const app = document.getElementById('k-app').value;
       const tier = document.getElementById('k-tier').value;
       const custom = document.getElementById('k-code').value.trim();
-      const autoCode = tier === 'Complete'
-        ? genReceiptForTier('IA')
-        : tier === 'Intermediate'
-        ? genReceiptForTier('I')
-        : tier === 'Advanced'
-        ? genReceiptForTier('A')
-        : genKeyCode('PSY-ADM');
-      const code = custom || autoCode;
+      const prefix = tier === 'Admin' ? 'PSY-ADM' : tier === 'Complete' ? 'PSY-ALL' : tier === 'Advanced' ? 'PSY-ADV' : 'PSY-INT';
+      const code = custom || genKeyCode(prefix);
       const keys = read(SK.KEYS, []);
       keys.unshift({ id: 'key_' + Date.now(), name, app, tier, code, active: true, createdAt: new Date().toLocaleDateString() });
       write(SK.KEYS, keys);
@@ -808,58 +531,10 @@
     }
 
     function saveConfig() {
-      const otaEl = document.getElementById('cfg-ota-repo');
-      const groqEl = document.getElementById('cfg-groq');
-      const ghEl = document.getElementById('cfg-gh');
-      const otaRepo = (otaEl && otaEl.value ? otaEl.value.trim() : '') || 'Rains746/Psycholexicon-OTA';
-      const groqKey = groqEl && groqEl.value ? groqEl.value.trim() : '';
-      const ghToken = ghEl && ghEl.value ? ghEl.value.trim() : '';
-      const prevCfg = read(SK.CONFIG, {});
-      write(SK.CONFIG, { ...prevCfg, otaRepo, groqKey, ghToken });
+      const groqKey = document.getElementById('cfg-groq').value.trim();
+      const ghToken = document.getElementById('cfg-gh').value.trim();
+      write(SK.CONFIG, { groqKey, ghToken });
       toast('Credentials saved locally');
-      render();
-    }
-
-    function buildRemoteContentPayload() {
-      const rawArticles = read(SK.ARTICLES, []);
-      const otaArticles = {};
-      rawArticles.forEach((a) => {
-        if (!a || !a.partId) return;
-        const bodyHtml = String(a.body || '').split(/\n\n+/).map((p) => `<p>${p.trim()}</p>`).join('');
-        const sections = Array.isArray(a.sections) && a.sections.length
-          ? a.sections
-          : [{ title: a.title || 'Studio Update', html: bodyHtml || '<p>Updated from Psycholexicon Studio.</p>' }];
-        otaArticles[a.partId] = {
-          title: a.title || '',
-          unitTitle: a.unitTitle || '',
-          tier: a.tier || '',
-          source: 'PL Studio OTA',
-          savedAt: new Date().toISOString(),
-          sections
-        };
-      });
-      const announcements = getStudioAnnouncements();
-      const premiumMcqs = getStudioMcqs();
-      return {
-        version: new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '.'),
-        announcement: '',
-        announcements,
-        pricing: {},
-        articles: otaArticles,
-        premiumMcqs,
-        terms: [],
-        updatedAt: new Date().toISOString()
-      };
-    }
-
-    function downloadRemoteContentJson() {
-      const payload = buildRemoteContentPayload();
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = 'remote_content.json';
-      a.click();
-      toast(`Downloaded remote_content.json (${payload.announcements.length} announcements, ${payload.premiumMcqs.length} MCQs)`);
     }
 
     function exportBundle() {
@@ -868,8 +543,6 @@
         apps: read(SK.APPS, DEFAULT_APPS),
         articles: read(SK.ARTICLES, []),
         keys: read(SK.KEYS, []),
-        announcements: getStudioAnnouncements(),
-        premiumMcqs: getStudioMcqs(),
       };
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
@@ -879,180 +552,19 @@
       toast('Exported update bundle JSON');
     }
 
-    function lessonJsonToSections(d) {
-      const sections = [];
-      const pushList = (title, arr) => {
-        if (!Array.isArray(arr) || !arr.length) return;
-        sections.push({ title, html: '<ul>' + arr.map(x => `<li>${esc(String(x))}</li>`).join('') + '</ul>' });
-      };
-      const pushDict = (title, obj) => {
-        if (!obj || typeof obj !== 'object' || Array.isArray(obj)) return;
-        const entries = Object.entries(obj);
-        if (!entries.length) return;
-        sections.push({
-          title,
-          html: entries.map(([k, v]) => `<p><strong>${esc(k.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()))}:</strong> ${esc(Array.isArray(v) ? v.join('; ') : String(v))}</p>`).join('')
-        });
-      };
-      if (d.definition) sections.push({ title: 'Core Definition', html: `<p>${esc(d.definition)}</p>` });
-      pushList('Learning Objectives', d.learning_objectives);
-      pushDict('Key Concepts', d.key_concepts);
-      pushList('Core Characteristics & Principles', d.research_characteristics || d.core_attributes);
-      pushDict('Comparative Contrast', d.research_vs_information_gathering || d.comparative_contrast);
-      pushDict('Conceptual Distinctions', d.research_method_methodology_distinction || d.conceptual_distinctions);
-      if (d.psychology_example && typeof d.psychology_example === 'object') {
-        const ex = d.psychology_example;
-        let h = '';
-        if (ex.question) h += `<p><strong>Research Question:</strong> ${esc(ex.question)}</p>`;
-        if (Array.isArray(ex.outline) && ex.outline.length) h += '<ol>' + ex.outline.map(s => `<li>${esc(s)}</li>`).join('') + '</ol>';
-        if (ex.critical_caution) h += `<p><strong>Critical Caution:</strong> ${esc(ex.critical_caution)}</p>`;
-        if (h) sections.push({ title: 'Applied Psychology Example', html: h });
-      }
-      pushList('Purposes & Applications', d.purposes_of_research || d.applications);
-      pushList('Common Methodological Errors', d.common_errors);
-      if (d.application_exercise) sections.push({ title: 'Application Exercise', html: `<p>${esc(d.application_exercise)}</p>` });
-      if (d.recap) sections.push({ title: 'Lesson Recap', html: `<p>${esc(d.recap)}</p>` });
-      return sections;
-    }
-
-    function importJsonText(rawText, overrideCategory) {
-      const cleaned = String(rawText || '').trim().replace(/^```json\s*/i, '').replace(/^```\s*/i, '').replace(/```$/i, '').trim();
-      const data = JSON.parse(cleaned);
-      if (!data || typeof data !== 'object') throw new Error('Expected a JSON object');
-
-      // Format 1: Daily Lesson JSON (e.g., unit, part, part_title)
-      if (data.unit !== undefined && data.part !== undefined && (data.part_title || data.definition)) {
-        const uNum = Math.max(1, Number(data.unit) || 1);
-        const pNum = Math.max(1, Number(data.part) || 1);
-        const pad = n => String(n).padStart(2, '0');
-        const targetCat = overrideCategory || data.category || (/psychology/i.test(data.unit_title || '') ? 'General Psychology' : 'Research Methodology');
-        const cIdx = Math.max(0, CATEGORIES.indexOf(targetCat));
-        const catId = 'cat_' + String(cIdx + 1).padStart(2, '0');
-        const partId = `${catId}_u${pad(uNum)}_p${pad(pNum)}`;
-        const sections = lessonJsonToSections(data);
-        const bodyText = sections.map(s => `<h3>${s.title}</h3>\n${s.html}`).join('\n\n');
-        const articles = read(SK.ARTICLES, []);
-        const entry = {
-          id: 'lesson_' + partId,
-          partId,
-          app: 'Psycholexicon',
-          category: targetCat,
-          unit: `Unit ${pad(uNum)} • Part ${pad(pNum)}`,
-          unitTitle: data.unit_title || '',
-          tier: uNum === 1 ? 'Beginner' : (uNum === 2 ? 'Intermediate' : 'Advanced'),
-          title: data.part_title || `Unit ${uNum} Part ${pNum}`,
-          body: bodyText,
-          sections,
-          updatedAt: new Date().toISOString().slice(0, 10)
-        };
-        const idx = articles.findIndex(a => a.partId === partId || a.id === entry.id);
-        if (idx >= 0) articles[idx] = { ...articles[idx], ...entry };
-        else articles.unshift(entry);
-        write(SK.ARTICLES, articles);
-        curTab = 'articles';
-        editArticleId = entry.id;
-        toast(`Imported lesson: ${entry.title}`);
-        render();
-        return;
-      }
-
-      // Format 2: remote_content.json OTA format (articles is a plain map)
-      if (data.articles && typeof data.articles === 'object' && !Array.isArray(data.articles)) {
-        const articles = read(SK.ARTICLES, []);
-        let count = 0;
-        Object.entries(data.articles).forEach(([partId, item]) => {
-          if (!item || typeof item !== 'object') return;
-          const secs = Array.isArray(item.sections) ? item.sections : [];
-          const body = secs.map(s => `<h3>${esc(s.title || '')}</h3>\n${s.html || ''}`).join('\n\n');
-          const entry = {
-            id: 'ota_' + partId,
-            partId,
-            app: 'Psycholexicon',
-            category: 'Research Methodology',
-            unit: partId,
-            tier: 'Advanced',
-            title: secs[0]?.title || partId,
-            body,
-            sections: secs,
-            updatedAt: (item.savedAt || new Date().toISOString()).slice(0, 10)
-          };
-          const idx = articles.findIndex(a => a.partId === partId || a.id === entry.id);
-          if (idx >= 0) articles[idx] = { ...articles[idx], ...entry };
-          else articles.unshift(entry);
-          count++;
-        });
-        if (!count) throw new Error('No articles found in OTA JSON');
-        write(SK.ARTICLES, articles);
-        curTab = 'articles';
-        toast(`Imported ${count} OTA article(s)!`);
-        render();
-        return;
-      }
-
-      // Format 3: Psycholexicon Studio Bundle JSON
-      let importedAny = false;
-      if (Array.isArray(data.apps)) { write(SK.APPS, data.apps); importedAny = true; }
-      if (Array.isArray(data.articles)) { write(SK.ARTICLES, data.articles); importedAny = true; }
-      if (Array.isArray(data.keys)) { write(SK.KEYS, data.keys); importedAny = true; }
-      if (Array.isArray(data.announcements)) { write(SK.ANNOUNCEMENTS, data.announcements); importedAny = true; }
-      if (Array.isArray(data.premiumMcqs)) { write(SK.MCQS, data.premiumMcqs); importedAny = true; }
-      if (!importedAny) throw new Error('Unrecognized JSON structure');
-      toast('Bundle imported!');
-      render();
-    }
-
-    function openJsonPasteModal() {
-      const existing = document.getElementById('json-paste-modal');
-      if (existing) existing.remove();
-      const wrap = document.createElement('div');
-      wrap.id = 'json-paste-modal';
-      wrap.style.cssText = 'position:fixed;inset:0;background:rgba(15,23,42,0.72);display:flex;align-items:center;justify-content:center;padding:1rem;z-index:9999';
-      wrap.innerHTML = `
-        <div class="card" style="width:100%;max-width:560px;max-height:90vh;overflow:auto">
-          <div class="row">
-            <div class="title">Paste Lesson or Bundle JSON</div>
-            <button class="btn sm" onclick="document.getElementById('json-paste-modal').remove()">Close</button>
-          </div>
-          <div class="sub">Works even inside Android WebView where file pickers are blocked. Choose the target category for lesson JSONs and paste below:</div>
-          <div><label class="lbl">Target Category (for Lesson JSON)</label><select id="json-paste-cat" class="sel">${CATEGORIES.map(c => `<option value="${esc(c)}" ${c === 'Research Methodology' ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></div>
-          <textarea id="json-paste-area" class="ta" style="min-height:220px;font-family:monospace;font-size:0.78rem" placeholder='{ "unit": 1, "part": 1, "part_title": "..." }'></textarea>
-          <div class="row">
-            <button class="btn primary" onclick="submitPastedJson()">Import Pasted JSON</button>
-            <button class="btn sm" onclick="document.getElementById('json-paste-modal').remove()">Cancel</button>
-          </div>
-        </div>
-      `;
-      document.body.appendChild(wrap);
-    }
-
-    function submitPastedJson() {
-      const val = document.getElementById('json-paste-area')?.value || '';
-      if (!val.trim()) { toast('Paste JSON first'); return; }
-      try {
-        importJsonText(val, document.getElementById('json-paste-cat')?.value);
-        document.getElementById('json-paste-modal')?.remove();
-      } catch (e) {
-        toast('Import failed: ' + (e.message || 'Invalid JSON'));
-      }
-    }
-
     function importBundle(ev) {
-      const input = ev.target;
-      const file = input.files?.[0];
+      const file = ev.target.files?.[0];
       if (!file) return;
       const fr = new FileReader();
       fr.onload = () => {
         try {
-          importJsonText(fr.result);
-        } catch (e) {
-          toast('Invalid JSON: ' + (e.message || 'Parse error'));
-        } finally {
-          input.value = '';
-        }
-      };
-      fr.onerror = () => {
-        toast('Could not read selected file');
-        input.value = '';
+          const data = JSON.parse(fr.result);
+          if (Array.isArray(data.apps)) write(SK.APPS, data.apps);
+          if (Array.isArray(data.articles)) write(SK.ARTICLES, data.articles);
+          if (Array.isArray(data.keys)) write(SK.KEYS, data.keys);
+          toast('Bundle imported!');
+          render();
+        } catch (_) { toast('Invalid JSON file'); }
       };
       fr.readAsText(file);
     }
@@ -1061,10 +573,27 @@
       const cfg = read(SK.CONFIG, {});
       if (!cfg.ghToken) { toast('Save a GitHub Personal Access Token first'); return; }
       const apps = read(SK.APPS, DEFAULT_APPS);
-      const repo = (cfg.otaRepo || '').trim() || 'Rains746/Psycholexicon-OTA';
+      const repo = apps[0]?.repo || 'Rains746/psycholexicon_andr';
       const path = 'remote_content.json';
-      const remotePayload = buildRemoteContentPayload();
-      const content = btoa(unescape(encodeURIComponent(JSON.stringify(remotePayload, null, 2))));
+      const rawArticles = read(SK.ARTICLES, []);
+      const otaArticles = {};
+      rawArticles.forEach((a) => {
+        if (!a || !a.partId) return;
+        const bodyHtml = String(a.body || '').split(/\n\n+/).map((p) => `<p>${p.trim()}</p>`).join('');
+        otaArticles[a.partId] = {
+          source: 'PL Studio OTA',
+          savedAt: new Date().toISOString(),
+          sections: [{ title: a.title || 'Studio Update', html: bodyHtml || '<p>Updated from Psycholexicon Studio.</p>' }]
+        };
+      });
+      const content = btoa(unescape(encodeURIComponent(JSON.stringify({
+        version: new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '.'),
+        announcement: '',
+        pricing: {},
+        articles: otaArticles,
+        terms: [],
+        updatedAt: new Date().toISOString()
+      }, null, 2))));
       toast('Pushing update to GitHub...');
       try {
         let sha = undefined;
